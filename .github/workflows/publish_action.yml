@@ -1,0 +1,17 @@
+# Publishes to the Comfy Registry on demand only: bump `version` in pyproject.toml, then run it from the Actions tab.
+name: Publish to Comfy Registry
+on:
+  workflow_dispatch:
+
+jobs:
+  publish-node:
+    name: Publish Custom Node to Registry
+    runs-on: ubuntu-latest
+    if: ${{ github.repository_owner == 'GeekatplayStudio' }}
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+      - name: Publish Custom Node
+        uses: Comfy-Org/publish-node-action@v1
+        with:
+          personal_access_token: ${{ secrets.REGISTRY_ACCESS_TOKEN }}

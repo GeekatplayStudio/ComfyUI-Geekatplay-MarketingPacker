@@ -1,0 +1,2 @@
+# Geekatplay Studio - Vladimir Chopine - geekatplay.com
+# No external pip dependencies required beyond standard ComfyUI (torch, numpy, Pillow).

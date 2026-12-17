@@ -1,0 +1,516 @@
+{
+  "schema_version": "1.0.0",
+  "studio": "Geekatplay Studio - Vladimir Chopine",
+  "target_model": "SenseNova-U1.6-8B-MoT",
+  "platforms": {
+    "shopify": {
+      "display_name": "Shopify Storefront",
+      "description": "High-converting e-commerce storefront hero shots, lifestyle banners, and editorial collection headers.",
+      "assets": [
+        {
+          "slot_name": "hero_square",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 2048,
+          "export_height": 2048,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Clean high-end commercial studio product photography on a seamless neutral studio backdrop with soft architectural key lighting, subtle natural contact shadow, razor-sharp material fidelity, centered hero framing.",
+          "safe_zone_note": "Keep product centered within inner 75% safe area; zero text, badges, or watermarks."
+        },
+        {
+          "slot_name": "lifestyle_wide",
+          "gen_width": 2560,
+          "gen_height": 1440,
+          "export_width": 2048,
+          "export_height": 1152,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": false,
+          "style_directive": "Editorial wide-angle lifestyle scene showcasing the product in an authentic, aspirational real-world environment with natural directional sunlight, shallow depth of field, and balanced negative space.",
+          "safe_zone_note": "Position product slightly off-center along rule-of-thirds so storefront overlay sections remain clean."
+        },
+        {
+          "slot_name": "collection_banner",
+          "gen_width": 2560,
+          "gen_height": 1600,
+          "export_width": 1600,
+          "export_height": 1000,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": true,
+          "style_directive": "Polished e-commerce editorial collection banner pairing the hero product on the right with clean high-contrast typographic headline, tagline, and minimal call-to-action pill badge on the left.",
+          "safe_zone_note": "Keep all headline typography and product silhouette inside the inner 80% safe frame for responsive cropping."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 70,
+        "tag_count": 15,
+        "max_tag_chars": 40,
+        "tone": "Modern, conversion-focused, benefit-driven storefront copy with scannable HTML-ready structure"
+      }
+    },
+    "social_media": {
+      "display_name": "Social Media Promo Pack (Instagram, Facebook, Reels, Pinterest)",
+      "description": "Scroll-stopping social media ad creatives with designer editorial typography directly on the image for Instagram, Facebook, TikTok/Reels, and Pinterest.",
+      "assets": [
+        {
+          "slot_name": "instagram_portrait_4x5",
+          "gen_width": 1792,
+          "gen_height": 2240,
+          "export_width": 1080,
+          "export_height": 1350,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": true,
+          "style_directive": "Flagship Instagram 4:5 vertical luxury ad poster with luminous commercial hero product staging, rich atmospheric depth, dedicated clean negative space at top/bottom, and magazine-grade editorial display headline and sleek offer badge designed directly into the composition.",
+          "safe_zone_note": "Keep hero product centered-middle and keep all designer headline & CTA badge typography cleanly inside the inner 84% portrait frame."
+        },
+        {
+          "slot_name": "instagram_reels_story_9x16",
+          "gen_width": 1440,
+          "gen_height": 2560,
+          "export_width": 1080,
+          "export_height": 1920,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": true,
+          "style_directive": "Scroll-stopping vertical 9:16 Instagram Story, Facebook Story, and TikTok/Reels campaign ad poster featuring dramatic glowing product photography in the center third, refined bold editorial quoted headline above, and a sleek high-contrast rounded offer pill badge below.",
+          "safe_zone_note": "Strictly keep all text, headlines, CTA badges, and focal product details inside the vertical middle 68% safe zone (leave top 14% and bottom 18% unobstructed for Story/Reels UI overlays)."
+        },
+        {
+          "slot_name": "instagram_facebook_square_1x1",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 1080,
+          "export_height": 1080,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": true,
+          "style_directive": "High-converting 1:1 Instagram Carousel & Facebook Feed designer promo graphic pairing studio-lit product photography with crisp editorial typography, refined typographic hierarchy, and clean contrast scrim behind the quoted headline and offer.",
+          "safe_zone_note": "Keep all typography and product silhouette inside inner 85% square with balanced margins."
+        },
+        {
+          "slot_name": "facebook_feed_ad_landscape",
+          "gen_width": 2560,
+          "gen_height": 1344,
+          "export_width": 1200,
+          "export_height": 630,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": true,
+          "style_directive": "Sleek widescreen Facebook, LinkedIn, and X sponsored ad banner placing the hero product dynamically on the right with bold, ultra-legible quoted headline, subtitle, and clean CTA pill aligned neatly on the left over rich uncluttered negative space.",
+          "safe_zone_note": "Keep text left-aligned and product right-balanced inside inner 84% widescreen safe frame."
+        },
+        {
+          "slot_name": "pinterest_pin_2x3",
+          "gen_width": 1664,
+          "gen_height": 2496,
+          "export_width": 1000,
+          "export_height": 1500,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": true,
+          "style_directive": "Editorial magazine-style 2:3 Pinterest discovery pin combining aspirational real-life product styling with a refined top display title block, subtle divider accent, and crisp quoted callout text engineered to stand out in mobile Pinterest grids.",
+          "safe_zone_note": "Keep title block and focal subject inside inner 85% vertical safe zone so mobile feed previews remain crisp."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 100,
+        "tag_count": 15,
+        "max_tag_chars": 30,
+        "tone": "Scroll-stopping, visual-first Instagram, Facebook, Reels & Pinterest social ad captions with strong opening hook, and engagement CTA"
+      }
+    },
+    "etsy": {
+      "display_name": "Etsy Marketplace",
+      "description": "Warm, tactile, artisan-focused visuals and 13-tag Etsy SEO metadata engineered for search square auto-crops.",
+      "assets": [
+        {
+          "slot_name": "listing_main",
+          "gen_width": 2240,
+          "gen_height": 1856,
+          "export_width": 2400,
+          "export_height": 2000,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 10,
+          "allow_text": false,
+          "style_directive": "Warm, inviting handcrafted natural-light product photograph resting on organic linen, warm timber, or textured stone; authentic tactile storytelling, soft window light, never sterile pure-white cutout.",
+          "safe_zone_note": "Etsy auto-crops the first listing photo to a 1:1 square in search results; keep the entire product comfortably centered inside the middle 60% safe zone."
+        },
+        {
+          "slot_name": "lifestyle_detail",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 2000,
+          "export_height": 2000,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 10,
+          "allow_text": false,
+          "style_directive": "Intimate macro detail and texture close-up highlighting craftsmanship, surface finish, joinery, or material quality with warm bokeh and subtle artisanal props.",
+          "safe_zone_note": "Center focal craftsmanship detail in inner 75% square."
+        },
+        {
+          "slot_name": "shop_banner",
+          "gen_width": 3200,
+          "gen_height": 800,
+          "export_width": 1600,
+          "export_height": 400,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 10,
+          "allow_text": true,
+          "style_directive": "Panoramic artisan shop header banner featuring warm editorial styling of the product with refined, legible centered brand headline and subtitle.",
+          "safe_zone_note": "Keep all banner text strictly centered inside the middle 60% horizontal safe zone so mobile headers never clip copy."
+        },
+        {
+          "slot_name": "shop_icon",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 500,
+          "export_height": 500,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 5,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Iconic, bold, uncluttered close-up emblem framing of the product with crisp silhouette contrast so it remains instantly recognizable at tiny 64px mobile avatar sizes.",
+          "safe_zone_note": "Keep subject inside a centered 75% circular safe area for rounded avatar crops."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 140,
+        "tag_count": 13,
+        "max_tag_chars": 20,
+        "tone": "Warm, authentic, handcrafted, gift-friendly storytelling optimized for Etsy search phrases"
+      }
+    },
+    "gumroad": {
+      "display_name": "Gumroad Digital & Creator",
+      "description": "High-impact creator launch covers, mobile-readable discover thumbnails, and widescreen feature previews.",
+      "assets": [
+        {
+          "slot_name": "cover_hero",
+          "gen_width": 2560,
+          "gen_height": 1440,
+          "export_width": 1280,
+          "export_height": 720,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 50,
+          "allow_text": true,
+          "style_directive": "High-impact creator product launch cover with sleek editorial infographic composition, bold crisp quoted title and subtitle typography, dramatic studio lighting, and rich depth.",
+          "safe_zone_note": "Keep headline and focal product within inner 82% frame for Gumroad header cards."
+        },
+        {
+          "slot_name": "discover_thumb",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 1200,
+          "export_height": 1200,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 50,
+          "allow_text": false,
+          "style_directive": "Bold, ultra-clean high-contrast product hero close-up on a vibrant studio backdrop, engineered for instant clickability and clarity at small Gumroad Discover grid sizes.",
+          "safe_zone_note": "Fill 70-80% of the square frame cleanly with strong edge separation."
+        },
+        {
+          "slot_name": "feature_preview",
+          "gen_width": 2560,
+          "gen_height": 1440,
+          "export_width": 1280,
+          "export_height": 720,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 50,
+          "allow_text": true,
+          "style_directive": "Clean widescreen feature showcase card displaying the product alongside sleek editorial callout typography summarizing its signature benefit and offer.",
+          "safe_zone_note": "Maintain crisp visual hierarchy with generous margins around text blocks."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 80,
+        "tag_count": 10,
+        "max_tag_chars": 30,
+        "tone": "Direct, punchy, creator-to-creator sales copy emphasizing outcomes, speed, and instant value"
+      }
+    },
+    "ebay": {
+      "display_name": "eBay Listing & Store",
+      "description": "Strict marketplace-compliant clean gallery photos, detail angles, and store billboard headers.",
+      "assets": [
+        {
+          "slot_name": "gallery_main",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 1600,
+          "export_height": 1600,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 12,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Strict eBay marketplace-compliant studio photograph on a pure neutral white to soft light-gray seamless cyclorama background, crisp three-point catalog lighting, full product visible with natural grounding shadow.",
+          "safe_zone_note": "Strict marketplace compliance: zero promotional text, zero watermarks, zero borders, zero price tags."
+        },
+        {
+          "slot_name": "angle_detail",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 1600,
+          "export_height": 1600,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 12,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Secondary 45-degree rear/side detail studio angle on a matching neutral light-gray backdrop showing build quality, ports, seams, and physical finishes accurately.",
+          "safe_zone_note": "Keep entire secondary view centered with zero overlaid text or graphics."
+        },
+        {
+          "slot_name": "store_billboard",
+          "gen_width": 3200,
+          "gen_height": 736,
+          "export_width": 1280,
+          "export_height": 290,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 12,
+          "allow_text": true,
+          "style_directive": "Sleek horizontal eBay Store billboard header combining clean product display on one side with crisp, bold, high-contrast quoted store headline and offer text.",
+          "safe_zone_note": "Keep text vertically centered inside inner 70% horizontal span."
+        },
+        {
+          "slot_name": "promo_square",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 640,
+          "export_height": 640,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 12,
+          "allow_text": false,
+          "style_directive": "Crisp square promotional catalog thumbnail showcasing the product at an appealing three-quarter studio angle with rich contrast.",
+          "safe_zone_note": "Keep subject cleanly centered within inner 80% square."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 80,
+        "tag_count": 12,
+        "max_tag_chars": 30,
+        "tone": "Clear, specification-driven, trustworthy retail catalog copy highlighting condition, dimensions, and shipping value"
+      }
+    },
+    "printify": {
+      "display_name": "Printify POD",
+      "description": "Print-on-demand storefront mockups, lifestyle scenes, and high-resolution 4:5 DTG/poster artwork.",
+      "assets": [
+        {
+          "slot_name": "mockup_square",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 2048,
+          "export_height": 2048,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Crisp square print-on-demand product mockup centered on a clean minimalist studio backdrop with soft diffused shadows and accurate fabric/surface texture.",
+          "safe_zone_note": "Center mockup cleanly inside inner 80% square with zero overlaid badges."
+        },
+        {
+          "slot_name": "lifestyle_scene",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 2048,
+          "export_height": 2048,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "allow_text": false,
+          "style_directive": "Warm modern lifestyle flat-lay or interior vignette featuring the product in natural everyday use with cohesive color styling.",
+          "safe_zone_note": "Keep hero product visually dominant in center-third."
+        },
+        {
+          "slot_name": "print_art_4x5",
+          "gen_width": 1792,
+          "gen_height": 2240,
+          "export_width": 3200,
+          "export_height": 4000,
+          "format": "PNG",
+          "dpi": 300,
+          "max_file_mb": 50,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Standalone high-craft graphic art print / illustration inspired by the product concept, razor-sharp edges, balanced poster composition suitable for DTG apparel or fine-art wall print, solid clean background.",
+          "safe_zone_note": "Keep key artwork elements within inner 88% print-safe area."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 90,
+        "tag_count": 15,
+        "max_tag_chars": 30,
+        "tone": "Upbeat, giftable print-on-demand storefront copy highlighting print durability, comfort, and style"
+      }
+    },
+    "printful": {
+      "display_name": "Printful POD",
+      "description": "Storefront mockups, vertical 9:16 Reels/Story promo creatives with typography, and 3000px square print art.",
+      "assets": [
+        {
+          "slot_name": "store_mockup",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 2048,
+          "export_height": 2048,
+          "format": "JPG",
+          "dpi": 72,
+          "max_file_mb": 20,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Crisp RGB commercial storefront mockup showing the product in sharp focus with soft studio lighting and realistic surface shading.",
+          "safe_zone_note": "Keep product cleanly centered inside inner 80% frame."
+        },
+        {
+          "slot_name": "social_promo",
+          "gen_width": 1440,
+          "gen_height": 2560,
+          "export_width": 1440,
+          "export_height": 2560,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 25,
+          "allow_text": true,
+          "style_directive": "Scroll-stopping vertical 9:16 Instagram Story / TikTok / Reels promo poster with dramatic hero product staging in center, bold quoted headline above, and clean quoted offer badge below.",
+          "safe_zone_note": "Keep all text and key subject inside vertical middle 70% safe zone (avoid top 14% and bottom 16% social UI overlays)."
+        },
+        {
+          "slot_name": "print_art_square",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 3000,
+          "export_height": 3000,
+          "format": "PNG",
+          "dpi": 300,
+          "max_file_mb": 50,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "High-resolution standalone square graphic illustration / emblem design suitable for sublimation, tote bags, or premium apparel printing on a clean solid backdrop.",
+          "safe_zone_note": "Keep artwork safely inside inner 88% print area."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 90,
+        "tag_count": 15,
+        "max_tag_chars": 30,
+        "tone": "Energetic, brand-forward POD & social commerce copy emphasizing premium materials and standout aesthetics"
+      }
+    },
+    "cafepress": {
+      "display_name": "CafePress POD",
+      "description": "300 DPI bleed-safe apparel, full-bleed 2:3 poster, and 7:11 sticker/card print artwork.",
+      "assets": [
+        {
+          "slot_name": "apparel_print",
+          "gen_width": 2048,
+          "gen_height": 2048,
+          "export_width": 2000,
+          "export_height": 2000,
+          "format": "PNG",
+          "dpi": 300,
+          "max_file_mb": 30,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Clean isolated square apparel graphic design with bold crisp shapes, rich saturated colors, and uniform solid transparent-ready background.",
+          "safe_zone_note": "Keep all graphic elements inside inner 85% trim-safe margin."
+        },
+        {
+          "slot_name": "poster_print",
+          "gen_width": 1664,
+          "gen_height": 2496,
+          "export_width": 2400,
+          "export_height": 3600,
+          "format": "PNG",
+          "dpi": 300,
+          "max_file_mb": 40,
+          "fixed_scene": true,
+          "allow_text": true,
+          "style_directive": "Gallery-grade vertical 2:3 full-bleed art poster combining expressive visual composition of the product/theme with tasteful quoted display typography.",
+          "safe_zone_note": "Keep all text and focal subjects inside inner 85% full-bleed trim-safe margin."
+        },
+        {
+          "slot_name": "sticker_card",
+          "gen_width": 1600,
+          "gen_height": 2528,
+          "export_width": 1400,
+          "export_height": 2200,
+          "format": "PNG",
+          "dpi": 300,
+          "max_file_mb": 25,
+          "fixed_scene": true,
+          "allow_text": false,
+          "style_directive": "Vibrant die-cut friendly graphic illustration / greeting card artwork with crisp silhouette and generous clean outer bleed border.",
+          "safe_zone_note": "Keep essential artwork strictly inside inner 85% bleed-safe margin for sticker/card trimming."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 85,
+        "tag_count": 15,
+        "max_tag_chars": 30,
+        "tone": "Fun, expressive, gift-oriented merchandise copy highlighting print quality and everyday personality"
+      }
+    },
+    "book_cover": {
+      "display_name": "Book & Media Cover",
+      "description": "Publisher-grade vertical eBook/media cover and 16:9 launch banner with self-corrected typography.",
+      "assets": [
+        {
+          "slot_name": "ebook_cover",
+          "gen_width": 1600,
+          "gen_height": 2560,
+          "export_width": 1600,
+          "export_height": 2560,
+          "format": "PNG",
+          "dpi": 300,
+          "max_file_mb": 50,
+          "allow_text": true,
+          "style_directive": "Bestselling publisher-grade vertical book cover design with dramatic focal art, unmistakable top quoted title typography, refined quoted subtitle, and clean bottom quoted author/brand credit.",
+          "safe_zone_note": "Keep all cover text inside inner 86% safe margin; ensure title remains legible at tiny Amazon/KDP thumbnail scale."
+        },
+        {
+          "slot_name": "promo_3d_banner",
+          "gen_width": 2560,
+          "gen_height": 1440,
+          "export_width": 1920,
+          "export_height": 1080,
+          "format": "PNG",
+          "dpi": 72,
+          "max_file_mb": 25,
+          "allow_text": true,
+          "style_directive": "Cinematic 16:9 launch promotional banner featuring an atmospheric 3D-staged presentation of the cover/product alongside bold quoted title, subtitle, and creator credit.",
+          "safe_zone_note": "Keep headline and focal product within inner 84% widescreen safe frame."
+        }
+      ],
+      "copy_rules": {
+        "max_title_chars": 100,
+        "tag_count": 7,
+        "max_tag_chars": 50,
+        "tone": "Compelling editorial publisher blurb with strong reader hook, takeaway bullets, and KDP/BISAC discovery keywords"
+      }
+    }
+  }
+}

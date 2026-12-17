@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "studio": "Geekatplay Studio - Vladimir Chopine",
+  "placeholders": [
+    "[Your Item]",
+    "[Your Brand]",
+    "[Your Name]",
+    "[Your Price]",
+    "[Your Offer]"
+  ],
+  "templates": {
+    "Custom (Use My Own Inputs Below)": {
+      "category": "custom",
+      "product_name": "",
+      "item_price": "",
+      "tagline_or_offer": "",
+      "product_description": "",
+      "creative_direction": "",
+      "visual_style": ""
+    },
+    "Handmade Beaded Jewelry & Bracelets": {
+      "category": "jewelry",
+      "product_name": "Beaded Bracelet",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Hand-strung [Your Item] by [Your Brand], crafted with translucent faceted gemstone and aurora crystal beads paired with 18k brushed gold spacers and a delicate secure clasp. Engineered to catch sunlight with a luminous inner glow.",
+      "creative_direction": "Create a luxury jewelry campaign from @image1, @image2, and @image3: stage @image1 on a sculpted matte travertine jewelry pedestal with dramatic pro studio rim lighting that makes the beads glow from within; capture @image2 bead texture and clasp craftsmanship in razor-sharp macro; show @image3 worn gracefully on a model's hands close-up in warm sunlit real life; and design high-converting Instagram, Facebook, and Reels ad posters with refined luxury serif typography and price badge [Your Price].",
+      "visual_style": "High-luxury commercial jewelry photography, warm architectural softbox key light, luminous glass caustics, sculpted travertine stone and ivory silk props, editorial Vogue-grade color grading"
+    },
+    "Fine Rings, Necklaces & Gemstones": {
+      "category": "fine_jewelry",
+      "product_name": "Gemstone Jewelry",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Exquisite [Your Item] designed by [Your Brand] featuring precision-cut ethical gemstones set in recycled solid 14k gold with mirror-polished prongs, gift-ready velvet presentation box, and authenticity card.",
+      "creative_direction": "Stage @image1 centered on brushed dark obsidian slate with subtle specular highlights and diamond fire sparkle; shoot @image2 extreme macro showing stone facets and metal hallmarking; showcase @image3 worn elegantly on a model's hand or collarbone in golden-hour editorial light; create polished social media promo graphics with crisp typography and price callout [Your Price].",
+      "visual_style": "Fine jewelry studio macro photography, crisp rim illumination, subtle dark reflective acrylic and velvet textures, rich contrast, timeless luxury magazine finish"
+    },
+    "3D Printed Miniatures, Props & Desk Organizers": {
+      "category": "3d_printed",
+      "product_name": "Display Miniature",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "High-resolution 3D printed [Your Item] crafted by [Your Brand] in matte silk filament / 12K resin with crisp geometric detail, hand-finished surfaces, and durable everyday construction for collectors, gamers, and modern workspaces.",
+      "creative_direction": "Display @image1 on a clean architectural concrete pedestal with dramatic dual-tone key and subtle cyan/amber rim light highlighting sculpted edges; shoot @image2 close-up showing fine layer craftsmanship and surface texture; place @image3 in a real modern creative studio desk or tabletop gaming setup; design punchy social ad cards featuring bold clean typography and price badge [Your Price].",
+      "visual_style": "Modern industrial design product photography, crisp directional studio lighting, subtle colorful rim highlights, matte concrete and walnut desk surfaces, ultra-sharp micro-detail"
+    },
+    "Books, eBooks & Digital Guides": {
+      "category": "books",
+      "product_name": "New Book Release",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "[Your Item] by [Your Name] ([Your Brand]) — an authoritative, richly illustrated volume and digital edition packed with actionable insights, step-by-step frameworks, and timeless visual storytelling.",
+      "creative_direction": "Create a bestselling publisher-grade vertical book cover for [Your Item] by [Your Name] with unmistakable typographic hierarchy and atmospheric focal art; stage @image1 as a crisp 3D hardcover and tablet mockup resting on a warm oak reading desk with soft coffee-shop morning sun; design widescreen launch banners and social promo cards featuring exact quoted title, author credit [Your Name], and price [Your Price].",
+      "visual_style": "Bestselling editorial publishing design, atmospheric cinematic cover illustration, crisp kerning, warm sunlit architectural study lifestyle photography"
+    },
+    "Apparel, Streetwear & Custom Clothing": {
+      "category": "clothing",
+      "product_name": "Studio Streetwear",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Premium heavyweight combed cotton [Your Item] from [Your Brand], pre-shrunk with reinforced double-needle stitching, vibrant fade-resistant DTG graphic artwork, and relaxed tailored silhouette.",
+      "creative_direction": "Present @image1 as a crisp clean studio ghost-mannequin or flat-lay storefront hero preserving exact print placement and fabric drape; shoot @image2 close-up highlighting knit texture, collar stitching, and vivid ink detail; stage @image3 worn by a stylish model in an urban golden-hour street lifestyle scene; produce bold vertical Reels and Instagram 4:5 lookbook ads with modern editorial typography and price [Your Price].",
+      "visual_style": "Contemporary fashion lookbook photography, crisp diffused daylight, authentic fabric weave textures, urban architectural backdrop, clean high-fashion color grading"
+    },
+    "Luxury Cosmetics & Skincare Creams": {
+      "category": "cosmetics",
+      "product_name": "Botanical Skincare",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Clean-beauty [Your Item] formulated by [Your Brand] with cold-pressed botanical extracts, hyaluronic hydration complex, and frosted glass airless packaging for visibly luminous, velvety skin.",
+      "creative_direction": "Stage @image1 on a sunlit cream travertine plinth surrounded by fresh water droplets and silky cream swatch smear; capture @image2 frosted glass bottle and metallic pump detail in crisp studio light; show @image3 held gracefully in a model's hand beside a spa stone basin; design editorial beauty ads for Instagram and Pinterest with refined minimal typography and price callout [Your Price].",
+      "visual_style": "Editorial luxury beauty campaign photography, luminous soft-window sunlight, glistening water droplets, creamy alabaster stone surfaces, clean fresh spa palette"
+    },
+    "Artisan Perfume & Fragrance Bottles": {
+      "category": "perfume",
+      "product_name": "Signature Scent",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Small-batch [Your Item] Eau de Parfum crafted by [Your Brand], blending warm amber, bergamot blossom, and sandalwood notes inside a heavy faceted crystal flacon with engraved metallic cap.",
+      "creative_direction": "Illuminate @image1 on a dark mirrored pedestal with dramatic golden backlight glowing straight through the amber glass fragrance bottle and subtle mist haze; capture @image2 bottle cap and embossed glass engraving close-up; stage @image3 surrounded by subtle botanical fragrance notes (citrus peel, cedarwood, silk ribbon) in moody editorial lighting; create high-fashion fragrance ad posters with luxury serif typography and price [Your Price].",
+      "visual_style": "Parisian haute-parfumerie commercial campaign photography, dramatic backlit glowing glass refraction, crisp caustic shadows, dark stone and warm gold highlights"
+    },
+    "Essential Oils, Serums & Apothecary Drops": {
+      "category": "oils",
+      "product_name": "Botanical Essential Oil",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "100% pure therapeutic-grade [Your Item] bottled by [Your Brand] in UV-protective amber glass with precision glass pipette dropper, steam-distilled for rich natural aroma and wellness rituals.",
+      "creative_direction": "Stage @image1 on warm natural cedar wood surrounded by fresh herbs, botanical leaves, and golden backlit amber glass glow; shoot @image2 macro detail of a single glowing golden oil droplet suspended from the glass dropper; place @image3 in a serene sunlit wellness bathroom/spa lifestyle scene; build clean organic social media ads with calming editorial typography and price [Your Price].",
+      "visual_style": "Organic botanical apothecary photography, warm golden-hour backlighting through amber glass, natural wood, fresh botanicals, crisp macro liquid clarity"
+    },
+    "Luxury Watches & Timepieces": {
+      "category": "watches",
+      "product_name": "Automatic Watch",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Precision-engineered [Your Item] timepiece by [Your Brand] with sapphire crystal glass, brushed 316L stainless steel case, luminous dial indices, and hand-stitched full-grain leather strap.",
+      "creative_direction": "Photograph @image1 resting on a sculpted dark charcoal stand at the classic 10:10 hand alignment with razor-sharp studio specular reflections across the bezel and sapphire glass; shoot @image2 extreme macro revealing dial guilloche texture, crown knurling, and luminous markers; show @image3 worn cleanly on a tailored cuff wrist in real-life architectural light; craft sleek luxury watch ads with bold typography and price [Your Price].",
+      "visual_style": "Swiss horology commercial macro photography, controlled strip-box specular reflections, deep obsidian and slate surfaces, razor-sharp metallic precision"
+    },
+    "Sneakers, Boots & Designer Footwear": {
+      "category": "shoes",
+      "product_name": "Artisan Sneakers",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Performance-cushioned [Your Item] footwear by [Your Brand] featuring breathable full-grain leather and suede overlays, sculpted responsive midsole, and all-day ergonomic comfort.",
+      "creative_direction": "Stage @image1 in a dynamic three-quarter floating/pedestal commercial hero angle on a clean modern studio cyclorama with crisp rim lighting; shoot @image2 close-up of suede stitching, outsole tread, and hardware eyelets; capture @image3 worn in motion on sunlit urban pavement; create bold streetwear Instagram and Reels launch posters with punchy display typography and price badge [Your Price].",
+      "visual_style": "Flagship athletic & designer footwear studio photography, dramatic low-angle hero perspective, crisp rim edge light, tactile suede and leather detail, energetic editorial grade"
+    },
+    "Gourmet Food, Chocolates & Artisan Snacks": {
+      "category": "food",
+      "product_name": "Artisan Treats",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Small-batch handcrafted [Your Item] made by [Your Brand] using single-origin organic ingredients, rich layered textures, and elegant gift-ready packaging delivered fresh.",
+      "creative_direction": "Stage @image1 in an appetizing hero culinary composition on dark handmade ceramic and linen with natural directional side-light highlighting glossy glazes and crisp textures; shoot @image2 indulgent close-up macro showing rich interior texture/crumble; place @image3 in a warm inviting table-sharing lifestyle scene; design mouth-watering Instagram 4:5 and Facebook promo cards with appetizing typography and price [Your Price].",
+      "visual_style": "Award-winning editorial food photography, directional warm natural window light, rich appetizing contrast, artisan ceramic tableware, shallow 85mm macro depth of field"
+    },
+    "Custom Cakes, Pastries & Bakery Goods": {
+      "category": "cakes",
+      "product_name": "Celebration Cake",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Freshly baked [Your Item] from [Your Brand] Bakery, crafted with cultured European buttercream, delicate hand-piped botanical accents, and moist multi-layer sponge for unforgettable celebrations.",
+      "creative_direction": "Showcase @image1 elevated on a scalloped porcelain cake stand with soft morning bakery window light and delicate sugar dusting; shoot @image2 delicious close-up of silk buttercream swirls, fresh berries, or clean layered slice; stage @image3 at a sunlit celebratory table setting; design irresistible local bakery Instagram & Pinterest promo ads with elegant script/serif typography and price [Your Price].",
+      "visual_style": "Patisserie editorial photography, airy sunlit bright-and-warm palette, crisp icing texture detail, porcelain pedestal, soft dreamy bokeh"
+    },
+    "Craft Drinks, Coffee Roasts & Specialty Beverages": {
+      "category": "drinks",
+      "product_name": "Craft Beverage",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Crafted in small batches by [Your Brand], [Your Item] delivers bright aromatic flavor notes, crisp refreshing finish, and bold shelf-ready packaging engineered for daily ritual.",
+      "creative_direction": "Stage @image1 chilled bottle/can or roast bag on a sleek bar stone surface with sparkling condensation droplets and glowing rim backlight; capture @image2 dynamic pour or steaming glass close-up with crisp ice and botanical garnish; place @image3 held in a refreshing sunlit cafe/outdoor lifestyle moment; design vibrant social media launch posters with crisp display typography and price [Your Price].",
+      "visual_style": "Commercial beverage campaign photography, crisp condensation beads, glowing backlit liquid refraction, dramatic studio highlights, vibrant refreshing color grade"
+    },
+    "Handcrafted Ceramics, Mugs & Home Decor": {
+      "category": "ceramics",
+      "product_name": "Ceramic Vessel",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Individually wheel-thrown [Your Item] by [Your Brand], finished in a satin speckled mineral glaze, kiln-fired for daily dishwasher-safe durability and organic sculptural warmth.",
+      "creative_direction": "Stage @image1 centered on warm travertine or raw oak with gentle raking window shadows highlighting hand-thrown ridges; capture @image2 tactile glaze speckle and stoneware rim macro; show @image3 styled in a cozy sunlit architectural living room or morning kitchen vignette; create refined Etsy & Pinterest editorial cards with clean serif typography and price [Your Price].",
+      "visual_style": "Architectural Digest interior & craft photography, soft directional morning light, organic stoneware, linen and oak textures, calm earthy editorial tones"
+    },
+    "Soy Candles, Wax Melts & Aromatherapy": {
+      "category": "candles",
+      "product_name": "Soy Candle",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Clean-burning 100% natural soy-coconut wax [Your Item] hand-poured by [Your Brand] with crackling wood wick, phthalate-free botanical fragrance oils, and reusable matte ceramic vessel (55-hour burn time).",
+      "creative_direction": "Photograph @image1 lit with a warm glowing golden flame on a travertine tray with soft ambient candlelight reflections; shoot @image2 close-up of the glowing wick, molten wax pool, and embossed vessel label; stage @image3 in a cozy evening living room or spa bath atmosphere; design warm inviting Instagram & Facebook promo cards with refined typography and price [Your Price].",
+      "visual_style": "Warm cozy luxury home-fragrance photography, golden candlelight glow, soft evening bokeh, tactile stone and knit throw textures, rich inviting warmth"
+    },
+    "Leather Bags, Wallets & Accessories": {
+      "category": "leather",
+      "product_name": "Leather Bag",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Heirloom-grade [Your Item] handcrafted by [Your Brand] from vegetable-tanned full-grain leather, solid brass hardware, and waxed saddle stitching built to develop a rich patina over decades.",
+      "creative_direction": "Stage @image1 upright on a warm walnut and brushed brass pedestal with sculpted studio shadows showing full grain texture; shoot @image2 macro close-up of saddle stitching, brass buckle, and burnished edges; show @image3 carried naturally by a model on a sunlit city street or cafe table; produce refined heritage social media ads with timeless editorial typography and price [Your Price].",
+      "visual_style": "Heritage luxury leathergoods studio photography, rich warm directional softbox light, deep cognac and espresso tones, authentic leather grain macro fidelity"
+    },
+    "Tech Gadgets, Camera Gear & Desk Accessories": {
+      "category": "tech",
+      "product_name": "Creator Hardware",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "CNC-machined anodized aluminum [Your Item] engineered by [Your Brand] for creators and photographers — ultra-compact, rock-solid ergonomics, and seamless plug-and-play workflow integration.",
+      "creative_direction": "Stage @image1 on a sleek matte graphite surface with crisp architectural rim lighting highlighting beveled anodized aluminum edges and tactile dials; shoot @image2 close-up macro of knurled controls, ports, and laser-etched markings; place @image3 in action on a moody pro creator/filmmaker desk setup; build sharp modern tech launch ads for Instagram, Facebook, and Gumroad with crisp geometric typography and price [Your Price].",
+      "visual_style": "Flagship consumer-tech launch photography, clean specular edge highlights, dark matte slate and warm key contrast, razor-sharp industrial product clarity"
+    },
+    "Digital Courses, LUTs, Presets & Creator Packs (Gumroad)": {
+      "category": "digital_creator",
+      "product_name": "Creator Asset Pack",
+      "item_price": "[Your Price]",
+      "tagline_or_offer": "[Your Offer]",
+      "product_description": "Complete instant-download [Your Item] created by [Your Name] ([Your Brand]) — packed with studio-tested presets, templates, high-res assets, and step-by-step video walkthroughs to accelerate your creative output.",
+      "creative_direction": "Design a sleek, ultra-modern creator product hero presentation combining @image1 visual showcase cards, floating 3D layered UI/box mockups, dramatic studio glow accents; and bold high-converting editorial typography displaying the exact title, offer, and price badge [Your Price].",
+      "visual_style": "Modern high-converting Gumroad & YouTube creator launch design, clean dark-glass studio aesthetic, subtle teal/amber accent glow, razor-sharp editorial typography"
+    }
+  }
+}
