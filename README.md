@@ -99,7 +99,7 @@ You need ComfyUI 0.49 or newer.
 ```bash
 cd ComfyUI/custom_nodes
 git clone https://github.com/GeekatplayStudio/ComfyUI-Geekatplay-MarketingPacker.git
-git clone https://github.com/GeekatplayStudio/ComfyUI-Canvas.git
+git clone https://github.com/GeekatplayStudio/ComfyUI-Canvas.git ComfyUI-Geekatplay-Canvas
 ```
 
 Restart ComfyUI, then open [`workflows/geekatplay_sensenova_marketing_packager.json`](workflows/geekatplay_sensenova_marketing_packager.json) by dragging it into the window. [Geekatplay Canvas](https://github.com/GeekatplayStudio/ComfyUI-Canvas) is the photo and prompt area in Bay 1.
