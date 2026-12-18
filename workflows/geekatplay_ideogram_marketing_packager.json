@@ -1,0 +1,3485 @@
+{
+  "id": "a2204f79-618e-5dd6-949a-ff734307b76e",
+  "revision": 0,
+  "last_node_id": 66,
+  "last_link_id": 155,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "MarkdownNote",
+      "pos": [
+        40,
+        1550
+      ],
+      "size": [
+        920,
+        680
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "How It Works, Model Downloads & Folders",
+      "widgets_values": [
+        "# Geekatplay Studio · Ideogram 4.6 Marketing Packager\n**Created by Vladimir Chopine · [geekatplay.com](https://geekatplay.com) · [@geekatplay](https://www.youtube.com/@geekatplay)**\n\n## You only need three steps\n1. **Drop your photos** on the Canvas (or none) and **write what you want** in its prompt box: the product, the pictures, the slogan, the price, anything buyers must know.\n2. **Tick your shops** in Bay 2.\n3. **Run.** Smart Brief reads your prompt and photos, fills in the Product Brief and plans one picture for every scene you asked for.\n\n**Need ideas?** The *EXAMPLE PROMPTS* column on the far right has ready-made prompts for clothing, 3D prints and jewelry. Copy one into the Canvas prompt box, drop your two photos, and change the names, price and pictures to yours.\n\n## Optional\n- **Read My Prompt & Fill These Fields** (button in the Product Brief) fills the fields without rendering, so you can check them first.\n- **Type in any field** to set it yourself. A typed value always wins, an empty field goes back to automatic, `-` means none.\n- **Product Type / Template** adds a ready-made look. With no prompt at all it supplies the product text and staging too.\n- **Draft Turbo Mode** and **Self-Correction** are SenseNova settings and do nothing here: Ideogram 4.6 always renders in 12 steps.\n\n## What makes the pictures\nSenseNova U1.6 reads your prompt, writes the scene for each picture and writes the listings, the same as the SenseNova workflow. Ideogram 4.6 Magic Prompt then turns each scene into an Ideogram caption while looking at your photos, and Ideogram 4.6 renders it with your photos attached at about 1MP. The export step resizes it to each shop's size.\n\n**License:** the Ideogram 4.6 weights are under the Ideogram 4.6 Non-Commercial license. Its model card allows commercial use only under US$1M yearly revenue. Read the license on Hugging Face before you sell with it.\n\n## Model Download Links\n- **SenseNova checkpoint, for the brief, scenes & listings (`models/checkpoints/`):** [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors)\n- **Stage #1 PE LLM (`models/text_encoders/`, optional):** [qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors) *(or set `Use Dedicated PE LLM = OFF` to use SenseNova's built-in VLM)*\n- **Ideogram 4.6 (`models/diffusion_models/`, accept the terms on Hugging Face first):** [ideogram_4.6_int8_convrot.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors)\n- **Ideogram text encoder (`models/text_encoders/`):** [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors)\n- **Magic Prompt LoRA (`models/loras/`):** [qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors)\n- **VAE (`models/vae/`):** [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors)\n\n## Model Storage Location\n```\n📂 ComfyUI/\n└── 📂 models/\n    ├── 📂 checkpoints/\n    │   └── sensenova_u1.6_8b_mot_int8_convrot.safetensors\n    ├── 📂 diffusion_models/\n    │   └── ideogram_4.6_int8_convrot.safetensors\n    ├── 📂 loras/\n    │   └── qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors\n    ├── 📂 text_encoders/\n    │   ├── qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors\n    │   └── qwen3vl_8b_int8_convrot.safetensors\n    └── 📂 vae/\n        └── flux2-vae.safetensors\n```"
+      ],
+      "widgets_values_named": {
+        "text": "# Geekatplay Studio · Ideogram 4.6 Marketing Packager\n**Created by Vladimir Chopine · [geekatplay.com](https://geekatplay.com) · [@geekatplay](https://www.youtube.com/@geekatplay)**\n\n## You only need three steps\n1. **Drop your photos** on the Canvas (or none) and **write what you want** in its prompt box: the product, the pictures, the slogan, the price, anything buyers must know.\n2. **Tick your shops** in Bay 2.\n3. **Run.** Smart Brief reads your prompt and photos, fills in the Product Brief and plans one picture for every scene you asked for.\n\n**Need ideas?** The *EXAMPLE PROMPTS* column on the far right has ready-made prompts for clothing, 3D prints and jewelry. Copy one into the Canvas prompt box, drop your two photos, and change the names, price and pictures to yours.\n\n## Optional\n- **Read My Prompt & Fill These Fields** (button in the Product Brief) fills the fields without rendering, so you can check them first.\n- **Type in any field** to set it yourself. A typed value always wins, an empty field goes back to automatic, `-` means none.\n- **Product Type / Template** adds a ready-made look. With no prompt at all it supplies the product text and staging too.\n- **Draft Turbo Mode** and **Self-Correction** are SenseNova settings and do nothing here: Ideogram 4.6 always renders in 12 steps.\n\n## What makes the pictures\nSenseNova U1.6 reads your prompt, writes the scene for each picture and writes the listings, the same as the SenseNova workflow. Ideogram 4.6 Magic Prompt then turns each scene into an Ideogram caption while looking at your photos, and Ideogram 4.6 renders it with your photos attached at about 1MP. The export step resizes it to each shop's size.\n\n**License:** the Ideogram 4.6 weights are under the Ideogram 4.6 Non-Commercial license. Its model card allows commercial use only under US$1M yearly revenue. Read the license on Hugging Face before you sell with it.\n\n## Model Download Links\n- **SenseNova checkpoint, for the brief, scenes & listings (`models/checkpoints/`):** [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors)\n- **Stage #1 PE LLM (`models/text_encoders/`, optional):** [qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors) *(or set `Use Dedicated PE LLM = OFF` to use SenseNova's built-in VLM)*\n- **Ideogram 4.6 (`models/diffusion_models/`, accept the terms on Hugging Face first):** [ideogram_4.6_int8_convrot.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors)\n- **Ideogram text encoder (`models/text_encoders/`):** [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors)\n- **Magic Prompt LoRA (`models/loras/`):** [qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors)\n- **VAE (`models/vae/`):** [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors)\n\n## Model Storage Location\n```\n📂 ComfyUI/\n└── 📂 models/\n    ├── 📂 checkpoints/\n    │   └── sensenova_u1.6_8b_mot_int8_convrot.safetensors\n    ├── 📂 diffusion_models/\n    │   └── ideogram_4.6_int8_convrot.safetensors\n    ├── 📂 loras/\n    │   └── qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors\n    ├── 📂 text_encoders/\n    │   ├── qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors\n    │   └── qwen3vl_8b_int8_convrot.safetensors\n    └── 📂 vae/\n        └── flux2-vae.safetensors\n```"
+      },
+      "color": "#163742",
+      "bgcolor": "#1F4C5B"
+    },
+    {
+      "id": 2,
+      "type": "GeekatplayCanvas",
+      "pos": [
+        40,
+        90
+      ],
+      "size": [
+        920,
+        1000
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "scene",
+          "type": "GAP_CANVAS",
+          "widget": {
+            "name": "scene"
+          },
+          "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            12,
+            110
+          ]
+        },
+        {
+          "name": "annotated",
+          "type": "IMAGE",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "name": "image_1",
+          "type": "IMAGE",
+          "slot_index": 2,
+          "links": [
+            1,
+            127,
+            128
+          ]
+        },
+        {
+          "name": "image_2",
+          "type": "IMAGE",
+          "slot_index": 3,
+          "links": [
+            2,
+            129,
+            130
+          ]
+        },
+        {
+          "name": "image_3",
+          "type": "IMAGE",
+          "slot_index": 4,
+          "links": [
+            3,
+            131,
+            132
+          ]
+        },
+        {
+          "name": "image_4",
+          "type": "IMAGE",
+          "slot_index": 5,
+          "links": [
+            4,
+            133,
+            134
+          ]
+        },
+        {
+          "name": "image_5",
+          "type": "IMAGE",
+          "slot_index": 6,
+          "links": [
+            5,
+            135,
+            136
+          ]
+        },
+        {
+          "name": "image_6",
+          "type": "IMAGE",
+          "slot_index": 7,
+          "links": [
+            6,
+            137,
+            138
+          ]
+        },
+        {
+          "name": "image_7",
+          "type": "IMAGE",
+          "slot_index": 8,
+          "links": [
+            7,
+            139,
+            140
+          ]
+        },
+        {
+          "name": "image_8",
+          "type": "IMAGE",
+          "slot_index": 9,
+          "links": [
+            8,
+            141,
+            142
+          ]
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "slot_index": 10,
+          "links": []
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "slot_index": 11,
+          "links": []
+        },
+        {
+          "name": "brief",
+          "type": "STRING",
+          "slot_index": 12,
+          "links": []
+        },
+        {
+          "name": "director",
+          "type": "STRING",
+          "slot_index": 13,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GeekatplayCanvas"
+      },
+      "title": "START HERE · Drop Photos & Write What You Want",
+      "widgets_values": [
+        "{\"v\": 1, \"model\": \"generic\", \"layout\": \"off\", \"frame\": {\"ratio\": \"16:9\", \"mp\": 1, \"w\": 1360, \"h\": 768}, \"items\": []}",
+        ""
+      ],
+      "widgets_values_named": {
+        "scene": "{\"v\": 1, \"model\": \"generic\", \"layout\": \"off\", \"frame\": {\"ratio\": \"16:9\", \"mp\": 1, \"w\": 1360, \"h\": 768}, \"items\": []}",
+        "prompt": ""
+      },
+      "color": "#1A4552",
+      "bgcolor": "#235B6B"
+    },
+    {
+      "id": 3,
+      "type": "SenseNovaReferencePack",
+      "pos": [
+        40,
+        1170
+      ],
+      "size": [
+        920,
+        300
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 1
+        },
+        {
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 2
+        },
+        {
+          "name": "images.image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "name": "images.image_4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 4
+        },
+        {
+          "name": "images.image_5",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 5
+        },
+        {
+          "name": "images.image_6",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 6
+        },
+        {
+          "name": "images.image_7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 7
+        },
+        {
+          "name": "images.image_8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "reference_pack",
+          "type": "SENSENOVA_REFS",
+          "slot_index": 0,
+          "links": [
+            25,
+            36,
+            112
+          ]
+        },
+        {
+          "name": "reference_catalog",
+          "type": "STRING",
+          "slot_index": 1,
+          "links": [
+            10
+          ]
+        },
+        {
+          "name": "has_references",
+          "type": "BOOLEAN",
+          "slot_index": 2,
+          "links": [
+            11
+          ]
+        },
+        {
+          "name": "reference_count",
+          "type": "INT",
+          "slot_index": 3,
+          "links": []
+        },
+        {
+          "name": "reference_sheet",
+          "type": "IMAGE",
+          "slot_index": 4,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaReferencePack"
+      },
+      "title": "Product Photos (@image1..@image8)",
+      "widgets_values": [
+        "",
+        ""
+      ],
+      "widgets_values_named": {
+        "input_subfolder": "",
+        "reference_notes": ""
+      },
+      "color": "#1A4552",
+      "bgcolor": "#235B6B"
+    },
+    {
+      "id": 4,
+      "type": "SenseNovaVendorSelector",
+      "pos": [
+        1080,
+        90
+      ],
+      "size": [
+        640,
+        400
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "vendor_selection",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            9
+          ]
+        },
+        {
+          "name": "selected_specs_table",
+          "type": "STRING",
+          "slot_index": 1,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaVendorSelector"
+      },
+      "title": "Where Do You Sell? (Each Box = One Ready-Made Pack)",
+      "widgets_values": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        0,
+        "smart_center_crop (fill exact frame)"
+      ],
+      "widgets_values_named": {
+        "shopify": true,
+        "social_media": true,
+        "etsy": false,
+        "gumroad": false,
+        "ebay": false,
+        "printify": false,
+        "printful": false,
+        "cafepress": false,
+        "book_cover": false,
+        "images_per_pack": 0,
+        "resize_mode": "smart_center_crop (fill exact frame)"
+      },
+      "color": "#1A544A",
+      "bgcolor": "#247063"
+    },
+    {
+      "id": 5,
+      "type": "SenseNovaPlatformSelector",
+      "pos": [
+        1080,
+        850
+      ],
+      "size": [
+        640,
+        830
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "vendor_selection",
+          "type": "STRING",
+          "link": 9
+        },
+        {
+          "name": "ai_brief",
+          "shape": 7,
+          "type": "STRING",
+          "link": 113
+        },
+        {
+          "name": "reference_catalog",
+          "shape": 7,
+          "type": "STRING",
+          "link": 10
+        },
+        {
+          "name": "has_references",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "link": 11
+        },
+        {
+          "name": "canvas_prompt",
+          "shape": 7,
+          "type": "STRING",
+          "link": 12
+        },
+        {
+          "name": "canvas_brief",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "platform_plan",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            26,
+            105
+          ]
+        },
+        {
+          "name": "asset_tasks",
+          "shape": 6,
+          "type": "STRING",
+          "slot_index": 1,
+          "links": [
+            29
+          ]
+        },
+        {
+          "name": "use_turbo_lora",
+          "type": "BOOLEAN",
+          "slot_index": 2,
+          "links": []
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "slot_index": 3,
+          "links": []
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "slot_index": 4,
+          "links": []
+        },
+        {
+          "name": "enable_prompt_enhancer",
+          "type": "BOOLEAN",
+          "slot_index": 5,
+          "links": [
+            31
+          ]
+        },
+        {
+          "name": "use_dedicated_pe_llm",
+          "type": "BOOLEAN",
+          "slot_index": 6,
+          "links": [
+            21
+          ]
+        },
+        {
+          "name": "copy_prompt",
+          "type": "STRING",
+          "slot_index": 7,
+          "links": [
+            23
+          ]
+        },
+        {
+          "name": "ai_copywriter_enabled",
+          "type": "BOOLEAN",
+          "slot_index": 8,
+          "links": [
+            22
+          ]
+        },
+        {
+          "name": "has_reference_image",
+          "type": "BOOLEAN",
+          "slot_index": 9,
+          "links": []
+        },
+        {
+          "name": "plan_summary",
+          "type": "STRING",
+          "slot_index": 10,
+          "links": [
+            14
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaPlatformSelector"
+      },
+      "title": "Product Brief · Optional, Blank Fields Fill Themselves",
+      "widgets_values": [
+        "Auto (Match My Prompt)",
+        "",
+        "",
+        "",
+        "",
+        "",
+        true,
+        true,
+        true,
+        42,
+        "fixed",
+        "",
+        "",
+        "",
+        true,
+        true,
+        "",
+        "auto (production + text only)",
+        "",
+        "Ideogram 4.6"
+      ],
+      "widgets_values_named": {
+        "prompt_template": "Auto (Match My Prompt)",
+        "product_name": "",
+        "item_price": "",
+        "tagline_or_offer": "",
+        "must_mention": "",
+        "brand_name": "",
+        "draft_turbo_mode": true,
+        "enable_prompt_enhancer": true,
+        "ai_copywriter_enabled": true,
+        "base_seed": 42,
+        "control_after_generate": "fixed",
+        "product_description": "",
+        "visual_style": "",
+        "output_folder_name": "",
+        "show_price_on_image": true,
+        "use_dedicated_pe_llm": true,
+        "creative_direction": "",
+        "self_correction_policy": "auto (production + text only)",
+        "custom_platforms_path": "",
+        "image_model": "Ideogram 4.6"
+      },
+      "color": "#1A3E57",
+      "bgcolor": "#235375"
+    },
+    {
+      "id": 6,
+      "type": "PreviewAny",
+      "pos": [
+        1080,
+        1740
+      ],
+      "size": [
+        640,
+        490
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "title": "Campaign Plan · What Will Be Made",
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "color": "#1D2A3A",
+      "bgcolor": "#27394F"
+    },
+    {
+      "id": 7,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        1900,
+        90
+      ],
+      "size": [
+        540,
+        110
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": []
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": [
+            19,
+            24,
+            111
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 2,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple",
+        "models": [
+          {
+            "name": "sensenova_u1.6_8b_mot_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors",
+            "directory": "checkpoints"
+          }
+        ]
+      },
+      "title": "SenseNova-U1.6-8B-MoT Checkpoint (INT8) · Brief, PE & Copywriter",
+      "widgets_values": [
+        "sensenova_u1.6_8b_mot_int8_convrot.safetensors"
+      ],
+      "widgets_values_named": {
+        "ckpt_name": "sensenova_u1.6_8b_mot_int8_convrot.safetensors"
+      },
+      "color": "#302647",
+      "bgcolor": "#423561"
+    },
+    {
+      "id": 10,
+      "type": "CLIPLoader",
+      "pos": [
+        1900,
+        280
+      ],
+      "size": [
+        540,
+        130
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            20
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "models": [
+          {
+            "name": "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "title": "Stage #1 PE LLM (Qwen3.5-9B I2I PE · Swappable to Gemma4/Qwen3-VL)",
+      "widgets_values": [
+        "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+        "stable_diffusion",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+        "type": "stable_diffusion",
+        "device": "default"
+      },
+      "color": "#38285C",
+      "bgcolor": "#4C367D"
+    },
+    {
+      "id": 11,
+      "type": "ComfySwitchNode",
+      "pos": [
+        1900,
+        490
+      ],
+      "size": [
+        540,
+        100
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "shape": 7,
+          "type": "CLIP",
+          "link": 19
+        },
+        {
+          "name": "on_true",
+          "shape": 7,
+          "type": "CLIP",
+          "link": 20
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "switch"
+          },
+          "link": 21
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            35
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "title": "PE LLM Switch (Dedicated LLM vs SenseNova Built-in VLM)",
+      "widgets_values": [
+        true
+      ],
+      "widgets_values_named": {
+        "switch": true
+      },
+      "color": "#38285C",
+      "bgcolor": "#4C367D"
+    },
+    {
+      "id": 12,
+      "type": "SenseNovaMultimodalTextGen",
+      "pos": [
+        1900,
+        670
+      ],
+      "size": [
+        540,
+        320
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "enabled",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "enabled"
+          },
+          "link": 22
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": 23
+        },
+        {
+          "name": "clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": 24
+        },
+        {
+          "name": "reference_pack",
+          "shape": 7,
+          "type": "SENSENOVA_REFS",
+          "link": 25
+        }
+      ],
+      "outputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            27
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaMultimodalTextGen"
+      },
+      "title": "AI Multimodal Copywriter LLM (Single-Wire Refs · Lazy)",
+      "widgets_values": [
+        true,
+        6000,
+        0.4,
+        42,
+        "fixed",
+        "You are a senior e-commerce creative director and social media strategist. Follow every marketplace character limit, tag count, item price, and tone directive strictly. Output ONLY clean, valid JSON with no commentary outside the JSON object.",
+        "",
+        false
+      ],
+      "widgets_values_named": {
+        "enabled": true,
+        "max_length": 6000,
+        "temperature": 0.4,
+        "seed": 42,
+        "control_after_generate": "fixed",
+        "system_prompt": "You are a senior e-commerce creative director and social media strategist. Follow every marketplace character limit, tag count, item price, and tone directive strictly. Output ONLY clean, valid JSON with no commentary outside the JSON object.",
+        "fallback_text": "",
+        "thinking": false
+      },
+      "color": "#4D3428",
+      "bgcolor": "#664536"
+    },
+    {
+      "id": 13,
+      "type": "SenseNovaCopyGenerator",
+      "pos": [
+        1900,
+        1070
+      ],
+      "size": [
+        540,
+        80
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "platform_plan",
+          "type": "STRING",
+          "link": 26
+        },
+        {
+          "name": "ai_copy_text",
+          "shape": 7,
+          "type": "STRING",
+          "link": 27
+        }
+      ],
+      "outputs": [
+        {
+          "name": "copy_bundle_json",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            106
+          ]
+        },
+        {
+          "name": "copy_preview_md",
+          "type": "STRING",
+          "slot_index": 1,
+          "links": [
+            28
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaCopyGenerator"
+      },
+      "title": "Marketplace SEO & Social Copy Formatter",
+      "color": "#4D3428",
+      "bgcolor": "#664536"
+    },
+    {
+      "id": 14,
+      "type": "PreviewAny",
+      "pos": [
+        1900,
+        1230
+      ],
+      "size": [
+        540,
+        1000
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "title": "Generated SEO & Social Copy (Markdown Preview)",
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "color": "#3D2B22",
+      "bgcolor": "#523A2E"
+    },
+    {
+      "id": 15,
+      "type": "StartLoop",
+      "pos": [
+        110,
+        2430
+      ],
+      "size": [
+        330,
+        260
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "parent_iteration",
+          "shape": 7,
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "initial_iteration_value",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "name": "mode.list",
+          "type": "STRING",
+          "link": 29
+        }
+      ],
+      "outputs": [
+        {
+          "name": "iteration_index",
+          "type": "INT",
+          "slot_index": 0,
+          "links": []
+        },
+        {
+          "name": "is_first",
+          "type": "BOOLEAN",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "name": "is_last",
+          "type": "BOOLEAN",
+          "slot_index": 2,
+          "links": []
+        },
+        {
+          "name": "list_item",
+          "type": "STRING",
+          "slot_index": 3,
+          "links": [
+            30
+          ]
+        },
+        {
+          "name": "current_iteration_value",
+          "type": "*",
+          "slot_index": 4,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "StartLoop"
+      },
+      "title": "Outer Loop · 1 Asset Slot at a Time",
+      "widgets_values": [
+        "List",
+        false
+      ],
+      "widgets_values_named": {
+        "mode": "List",
+        "cache_iterations": false
+      },
+      "color": "#1D3554",
+      "bgcolor": "#294B75"
+    },
+    {
+      "id": 16,
+      "type": "SenseNovaAssetPromptBuilder",
+      "pos": [
+        110,
+        2770
+      ],
+      "size": [
+        330,
+        230
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "asset_task",
+          "type": "STRING",
+          "link": 30
+        }
+      ],
+      "outputs": [
+        {
+          "name": "pe_request",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            32
+          ]
+        },
+        {
+          "name": "pe_system_prompt",
+          "type": "STRING",
+          "slot_index": 1,
+          "links": [
+            33
+          ]
+        },
+        {
+          "name": "fallback_positive_prompt",
+          "type": "STRING",
+          "slot_index": 2,
+          "links": [
+            34
+          ]
+        },
+        {
+          "name": "negative_prompt",
+          "type": "STRING",
+          "slot_index": 3,
+          "links": []
+        },
+        {
+          "name": "gen_width",
+          "type": "INT",
+          "slot_index": 4,
+          "links": [
+            119,
+            120,
+            121
+          ]
+        },
+        {
+          "name": "gen_height",
+          "type": "INT",
+          "slot_index": 5,
+          "links": [
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "name": "use_self_correction",
+          "type": "BOOLEAN",
+          "slot_index": 6,
+          "links": []
+        },
+        {
+          "name": "asset_seed",
+          "type": "INT",
+          "slot_index": 7,
+          "links": [
+            37,
+            125,
+            126
+          ]
+        },
+        {
+          "name": "asset_label",
+          "type": "STRING",
+          "slot_index": 8,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaAssetPromptBuilder"
+      },
+      "title": "Asset Prompt & Spec Builder",
+      "color": "#1A4552",
+      "bgcolor": "#235B6B"
+    },
+    {
+      "id": 17,
+      "type": "SenseNovaMultimodalTextGen",
+      "pos": [
+        110,
+        3080
+      ],
+      "size": [
+        330,
+        560
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "enabled",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "enabled"
+          },
+          "link": 31
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": 32
+        },
+        {
+          "name": "system_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "system_prompt"
+          },
+          "link": 33
+        },
+        {
+          "name": "fallback_text",
+          "type": "STRING",
+          "widget": {
+            "name": "fallback_text"
+          },
+          "link": 34
+        },
+        {
+          "name": "clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": 35
+        },
+        {
+          "name": "reference_pack",
+          "shape": 7,
+          "type": "SENSENOVA_REFS",
+          "link": 36
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 37
+        }
+      ],
+      "outputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            118
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaMultimodalTextGen"
+      },
+      "title": "Stage #1 Prompt Analyzer & Enhancer (PE)",
+      "widgets_values": [
+        true,
+        8192,
+        0.7,
+        42,
+        "fixed",
+        "",
+        "",
+        true
+      ],
+      "widgets_values_named": {
+        "enabled": true,
+        "max_length": 8192,
+        "temperature": 0.7,
+        "seed": 42,
+        "control_after_generate": "fixed",
+        "system_prompt": "",
+        "fallback_text": "",
+        "thinking": true
+      },
+      "color": "#38285C",
+      "bgcolor": "#4C367D"
+    },
+    {
+      "id": 44,
+      "type": "EndLoop",
+      "pos": [
+        2370,
+        2600
+      ],
+      "size": [
+        330,
+        130
+      ],
+      "flags": {},
+      "order": 44,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "output_value",
+          "shape": 7,
+          "type": "*",
+          "link": 155
+        },
+        {
+          "name": "next_iteration_value",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "outputs",
+          "shape": 6,
+          "type": "*",
+          "slot_index": 0,
+          "links": [
+            104
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EndLoop"
+      },
+      "title": "End Outer Loop · Collect All Assets",
+      "widgets_values": [
+        true
+      ],
+      "widgets_values_named": {
+        "accumulate": true
+      },
+      "color": "#1D3554",
+      "bgcolor": "#294B75"
+    },
+    {
+      "id": 45,
+      "type": "SenseNovaPackagerExporter",
+      "pos": [
+        2660,
+        90
+      ],
+      "size": [
+        1000,
+        190
+      ],
+      "flags": {},
+      "order": 45,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 104
+        },
+        {
+          "name": "platform_plan",
+          "type": "STRING",
+          "link": 105
+        },
+        {
+          "name": "copy_bundle_json",
+          "type": "STRING",
+          "link": 106
+        }
+      ],
+      "outputs": [
+        {
+          "name": "preview_grid",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            107
+          ]
+        },
+        {
+          "name": "zip_path",
+          "type": "STRING",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "name": "export_report",
+          "type": "STRING",
+          "slot_index": 2,
+          "links": [
+            109
+          ]
+        },
+        {
+          "name": "saved_listing_text",
+          "type": "STRING",
+          "slot_index": 3,
+          "links": [
+            108
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaPackagerExporter"
+      },
+      "title": "Geekatplay Marketing Packager & ZIP Export (Saves Images + .txt/.md/.json + .zip)",
+      "widgets_values": [
+        92,
+        true,
+        true
+      ],
+      "widgets_values_named": {
+        "jpeg_quality": 92,
+        "create_zip": true,
+        "include_contact_sheet": true
+      },
+      "color": "#154234",
+      "bgcolor": "#1E5E4A"
+    },
+    {
+      "id": 46,
+      "type": "PreviewImage",
+      "pos": [
+        2660,
+        360
+      ],
+      "size": [
+        1000,
+        820
+      ],
+      "flags": {},
+      "order": 46,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 107
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "title": "Geekatplay Studio — Campaign Contact Sheet Preview",
+      "color": "#154234",
+      "bgcolor": "#1E5E4A"
+    },
+    {
+      "id": 47,
+      "type": "PreviewAny",
+      "pos": [
+        2660,
+        1260
+      ],
+      "size": [
+        1000,
+        500
+      ],
+      "flags": {},
+      "order": 47,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 108
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "title": "Saved Product Listing Text (Title, Price, Bullets, Description & Tags — Copy/Paste Ready)",
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "color": "#154234",
+      "bgcolor": "#1E5E4A"
+    },
+    {
+      "id": 48,
+      "type": "PreviewAny",
+      "pos": [
+        2660,
+        1840
+      ],
+      "size": [
+        1000,
+        390
+      ],
+      "flags": {},
+      "order": 48,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 109
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "title": "Export Report, Saved File Paths & Deliverable ZIP Archive",
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "color": "#154234",
+      "bgcolor": "#1E5E4A"
+    },
+    {
+      "id": 49,
+      "type": "SenseNovaPromptBrief",
+      "pos": [
+        1080,
+        570
+      ],
+      "size": [
+        640,
+        220
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "prompt",
+          "shape": 7,
+          "type": "STRING",
+          "link": 110
+        },
+        {
+          "name": "clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": 111
+        },
+        {
+          "name": "reference_pack",
+          "shape": 7,
+          "type": "SENSENOVA_REFS",
+          "link": 112
+        }
+      ],
+      "outputs": [
+        {
+          "name": "ai_brief",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            113
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SenseNovaPromptBrief"
+      },
+      "title": "Smart Brief · AI Reads Your Prompt & Photos",
+      "widgets_values": [
+        true,
+        1600,
+        42,
+        "fixed"
+      ],
+      "color": "#1A3E57",
+      "bgcolor": "#235375",
+      "widgets_values_named": {
+        "enabled": true,
+        "max_length": 1600,
+        "seed": 42,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 50,
+      "type": "UNETLoader",
+      "pos": [
+        520,
+        2470
+      ],
+      "size": [
+        400,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "UNETLoader",
+        "models": [
+          {
+            "name": "ideogram_4.6_int8_convrot.safetensors",
+            "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            114,
+            146
+          ]
+        }
+      ],
+      "title": "Ideogram 4.6 Model (INT8)",
+      "widgets_values_named": {
+        "unet_name": "ideogram_4.6_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "widgets_values": [
+        "ideogram_4.6_int8_convrot.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 51,
+      "type": "CLIPLoader",
+      "pos": [
+        520,
+        2660
+      ],
+      "size": [
+        400,
+        130
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "CLIPLoader",
+        "models": [
+          {
+            "name": "qwen3vl_8b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            115,
+            117
+          ]
+        }
+      ],
+      "title": "Ideogram Text Encoder (Qwen3-VL 8B)",
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+        "type": "ideogram4",
+        "device": "default"
+      },
+      "widgets_values": [
+        "qwen3vl_8b_int8_convrot.safetensors",
+        "ideogram4",
+        "default"
+      ]
+    },
+    {
+      "id": 52,
+      "type": "LoraLoader",
+      "pos": [
+        520,
+        2870
+      ],
+      "size": [
+        400,
+        130
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "LoraLoader",
+        "models": [
+          {
+            "name": "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+            "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+            "directory": "loras"
+          }
+        ]
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 114
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 115
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": []
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": [
+            116
+          ]
+        }
+      ],
+      "title": "Magic Prompt LoRA (Text Encoder Only)",
+      "widgets_values_named": {
+        "lora_name": "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+        "strength_model": 0,
+        "strength_clip": 1
+      },
+      "widgets_values": [
+        "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+        0,
+        1
+      ]
+    },
+    {
+      "id": 53,
+      "type": "VAELoader",
+      "pos": [
+        520,
+        3080
+      ],
+      "size": [
+        400,
+        80
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "VAELoader",
+        "models": [
+          {
+            "name": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            145,
+            154
+          ]
+        }
+      ],
+      "title": "Flux.2 VAE",
+      "widgets_values_named": {
+        "vae_name": "flux2-vae.safetensors"
+      },
+      "widgets_values": [
+        "flux2-vae.safetensors"
+      ]
+    },
+    {
+      "id": 54,
+      "type": "Ideogram46MagicPrompt",
+      "pos": [
+        1000,
+        2470
+      ],
+      "size": [
+        450,
+        560
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "Ideogram46MagicPrompt"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 116
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": 118,
+          "widget": {
+            "name": "prompt"
+          }
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "link": 119,
+          "shape": 7
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": 122,
+          "shape": 7
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": 125,
+          "widget": {
+            "name": "seed"
+          }
+        },
+        {
+          "name": "images",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "images.image1",
+          "type": "IMAGE",
+          "link": 127,
+          "shape": 7
+        },
+        {
+          "name": "images.image2",
+          "type": "IMAGE",
+          "link": 129,
+          "shape": 7
+        },
+        {
+          "name": "images.image3",
+          "type": "IMAGE",
+          "link": 131,
+          "shape": 7
+        },
+        {
+          "name": "images.image4",
+          "type": "IMAGE",
+          "link": 133,
+          "shape": 7
+        },
+        {
+          "name": "images.image5",
+          "type": "IMAGE",
+          "link": 135,
+          "shape": 7
+        },
+        {
+          "name": "images.image6",
+          "type": "IMAGE",
+          "link": 137,
+          "shape": 7
+        },
+        {
+          "name": "images.image7",
+          "type": "IMAGE",
+          "link": 139,
+          "shape": 7
+        },
+        {
+          "name": "images.image8",
+          "type": "IMAGE",
+          "link": 141,
+          "shape": 7
+        },
+        {
+          "name": "images.image9",
+          "type": "IMAGE",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "caption",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            143
+          ]
+        }
+      ],
+      "title": "Ideogram 4.6 Magic Prompt (Reads Your Photos)",
+      "widgets_values_named": {
+        "prompt": "",
+        "seed": 42,
+        "control_after_generate": "fixed",
+        "max_length": 8192,
+        "temperature": 0.7,
+        "top_k": 20,
+        "top_p": 0.8
+      },
+      "widgets_values": [
+        "",
+        42,
+        "fixed",
+        8192,
+        0.7,
+        20,
+        0.8
+      ],
+      "showAdvanced": true,
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 55,
+      "type": "CLIPTextEncode",
+      "pos": [
+        1000,
+        3110
+      ],
+      "size": [
+        450,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 143,
+          "widget": {
+            "name": "text"
+          }
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 117
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            144
+          ]
+        }
+      ],
+      "title": "Encode Caption (No LoRA)",
+      "widgets_values_named": {
+        "text": ""
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 56,
+      "type": "ReferenceMultiLatent",
+      "pos": [
+        1530,
+        2470
+      ],
+      "size": [
+        360,
+        430
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "ReferenceMultiLatent"
+      },
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 144
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 145,
+          "shape": 7
+        },
+        {
+          "name": "images.image0",
+          "type": "IMAGE",
+          "link": 128,
+          "shape": 7
+        },
+        {
+          "name": "images.image1",
+          "type": "IMAGE",
+          "link": 130,
+          "shape": 7
+        },
+        {
+          "name": "images.image2",
+          "type": "IMAGE",
+          "link": 132,
+          "shape": 7
+        },
+        {
+          "name": "images.image3",
+          "type": "IMAGE",
+          "link": 134,
+          "shape": 7
+        },
+        {
+          "name": "images.image4",
+          "type": "IMAGE",
+          "link": 136,
+          "shape": 7
+        },
+        {
+          "name": "images.image5",
+          "type": "IMAGE",
+          "link": 138,
+          "shape": 7
+        },
+        {
+          "name": "images.image6",
+          "type": "IMAGE",
+          "link": 140,
+          "shape": 7
+        },
+        {
+          "name": "images.image7",
+          "type": "IMAGE",
+          "link": 142,
+          "shape": 7
+        },
+        {
+          "name": "images.image8",
+          "type": "IMAGE",
+          "link": null,
+          "shape": 7
+        },
+        {
+          "name": "resolution",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "link": null,
+          "widget": {
+            "name": "resolution"
+          }
+        },
+        {
+          "name": "resolution.megapixels",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "resolution.megapixels"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            147
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "name": "empty_latent",
+          "type": "LATENT",
+          "slot_index": 2,
+          "links": []
+        }
+      ],
+      "title": "Attach Your Photos (@image1..@image8)",
+      "widgets_values_named": {
+        "resolution": "resize",
+        "resolution.megapixels": 1
+      },
+      "widgets_values": [
+        "resize",
+        1
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 57,
+      "type": "EmptyFlux2LatentImage",
+      "pos": [
+        1530,
+        2980
+      ],
+      "size": [
+        360,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "EmptyFlux2LatentImage"
+      },
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "link": 120,
+          "widget": {
+            "name": "width"
+          }
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": 123,
+          "widget": {
+            "name": "height"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            152
+          ]
+        }
+      ],
+      "title": "Picture Size (~1MP, Resized on Export)",
+      "widgets_values_named": {
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 1
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ]
+    },
+    {
+      "id": 58,
+      "type": "Ideogram4Scheduler",
+      "pos": [
+        1530,
+        3170
+      ],
+      "size": [
+        360,
+        200
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "Ideogram4Scheduler"
+      },
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "link": 121,
+          "widget": {
+            "name": "width"
+          }
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": 124,
+          "widget": {
+            "name": "height"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "slot_index": 0,
+          "links": [
+            151
+          ]
+        }
+      ],
+      "title": "Ideogram 4.6 Scheduler (12 Steps)",
+      "widgets_values_named": {
+        "steps": 12,
+        "width": 1024,
+        "height": 1024,
+        "mu": 1.25,
+        "std": 2.25,
+        "alpha": 0.25
+      },
+      "widgets_values": [
+        12,
+        1024,
+        1024,
+        1.25,
+        2.25,
+        0.25
+      ]
+    },
+    {
+      "id": 59,
+      "type": "RandomNoise",
+      "pos": [
+        1970,
+        2470
+      ],
+      "size": [
+        320,
+        90
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "RandomNoise"
+      },
+      "inputs": [
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "link": 126,
+          "widget": {
+            "name": "noise_seed"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "slot_index": 0,
+          "links": [
+            148
+          ]
+        }
+      ],
+      "title": "Noise (Seed per Picture)",
+      "widgets_values_named": {
+        "noise_seed": 42,
+        "control_after_generate": "fixed"
+      },
+      "widgets_values": [
+        42,
+        "fixed"
+      ]
+    },
+    {
+      "id": 60,
+      "type": "KSamplerSelect",
+      "pos": [
+        1970,
+        2640
+      ],
+      "size": [
+        320,
+        60
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "KSamplerSelect"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "slot_index": 0,
+          "links": [
+            150
+          ]
+        }
+      ],
+      "title": "Sampler",
+      "widgets_values_named": {
+        "sampler_name": "euler"
+      },
+      "widgets_values": [
+        "euler"
+      ]
+    },
+    {
+      "id": 61,
+      "type": "BasicGuider",
+      "pos": [
+        1970,
+        2780
+      ],
+      "size": [
+        320,
+        50
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "BasicGuider"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 146
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 147
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "slot_index": 0,
+          "links": [
+            149
+          ]
+        }
+      ],
+      "title": "Guider"
+    },
+    {
+      "id": 62,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        1970,
+        2910
+      ],
+      "size": [
+        320,
+        420
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "SamplerCustomAdvanced"
+      },
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 148
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 149
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 150
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 151
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 152
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            153
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "slot_index": 1,
+          "links": []
+        }
+      ],
+      "title": "Ideogram 4.6 Render",
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 63,
+      "type": "VAEDecode",
+      "pos": [
+        2370,
+        2470
+      ],
+      "size": [
+        300,
+        50
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.0",
+        "Node name for S&R": "VAEDecode"
+      },
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 153
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 154
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            155
+          ]
+        }
+      ],
+      "title": "Decode Picture"
+    },
+    {
+      "id": 64,
+      "type": "MarkdownNote",
+      "pos": [
+        3780,
+        60
+      ],
+      "size": [
+        900,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "Example Prompt · Clothing / Dress",
+      "widgets_values": [
+        "# 👗 Clothing / Dress\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our new summer dress, the Seraphina Linen Wrap Dress by Lunaveil Atelier. @image1 shows the front of the dress and @image2 shows the back and the linen fabric up close. Price $89. Slogan: Summer starts here. Must mention: 100% European linen, sizes XS to XXL, free returns within 30 days. Style: editorial fashion photography, soft natural daylight, warm sand, cream and sage green colors, airy and elegant. Make these pictures: the dress on a dress form mannequin in a bright sunlit studio; the dress hanging on a wooden hanger against a white linen wall; a flat lay of the folded dress with a straw hat, leather sandals and sunglasses; a young woman wearing the dress walking along a beach boardwalk at golden hour; the same woman wearing it at an outdoor café table, laughing with a friend; a close-up of the wrap tie and the linen texture; the back of the dress on the mannequin; the dress on a clothing rack in a small boutique with soft window light."
+      ],
+      "widgets_values_named": {
+        "text": "# 👗 Clothing / Dress\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our new summer dress, the Seraphina Linen Wrap Dress by Lunaveil Atelier. @image1 shows the front of the dress and @image2 shows the back and the linen fabric up close. Price $89. Slogan: Summer starts here. Must mention: 100% European linen, sizes XS to XXL, free returns within 30 days. Style: editorial fashion photography, soft natural daylight, warm sand, cream and sage green colors, airy and elegant. Make these pictures: the dress on a dress form mannequin in a bright sunlit studio; the dress hanging on a wooden hanger against a white linen wall; a flat lay of the folded dress with a straw hat, leather sandals and sunglasses; a young woman wearing the dress walking along a beach boardwalk at golden hour; the same woman wearing it at an outdoor café table, laughing with a friend; a close-up of the wrap tie and the linen texture; the back of the dress on the mannequin; the dress on a clothing rack in a small boutique with soft window light."
+      },
+      "color": "#4A2E3F",
+      "bgcolor": "#5E3A50"
+    },
+    {
+      "id": 65,
+      "type": "MarkdownNote",
+      "pos": [
+        3780,
+        540
+      ],
+      "size": [
+        900,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "Example Prompt · 3D Printed Miniature",
+      "widgets_values": [
+        "# 🐉 3D Printed Miniature\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are my 3D printable miniature, the Ironbark Dwarf Ranger, a small 32 mm tabletop figure that fits on a fingertip. @image1 shows it painted and @image2 shows the unpainted gray print. Price $7.50. Slogan: Print it, paint it, play it. Must mention: digital STL download only, presupported files, no physical item is shipped. Style: cozy hobby room, warm lamp light, rich fantasy colors, macro product photography with a shallow depth of field. Make these pictures: the painted figure on a round display stand in front of a dark backdrop; the gray unpainted print still on the 3D printer build plate right after printing; the half-painted figure on a hobby desk next to paint pots and a fine brush; a hand holding the tiny figure between two fingers to show how small it is; the small figure on a tabletop game board among other miniatures and dice; a father and his daughter painting the tiny figure together at a crafting table; three copies of the figure in different paint schemes standing in a row on a shelf."
+      ],
+      "widgets_values_named": {
+        "text": "# 🐉 3D Printed Miniature\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are my 3D printable miniature, the Ironbark Dwarf Ranger, a small 32 mm tabletop figure that fits on a fingertip. @image1 shows it painted and @image2 shows the unpainted gray print. Price $7.50. Slogan: Print it, paint it, play it. Must mention: digital STL download only, presupported files, no physical item is shipped. Style: cozy hobby room, warm lamp light, rich fantasy colors, macro product photography with a shallow depth of field. Make these pictures: the painted figure on a round display stand in front of a dark backdrop; the gray unpainted print still on the 3D printer build plate right after printing; the half-painted figure on a hobby desk next to paint pots and a fine brush; a hand holding the tiny figure between two fingers to show how small it is; the small figure on a tabletop game board among other miniatures and dice; a father and his daughter painting the tiny figure together at a crafting table; three copies of the figure in different paint schemes standing in a row on a shelf."
+      },
+      "color": "#2E3F4A",
+      "bgcolor": "#3A505E"
+    },
+    {
+      "id": 66,
+      "type": "MarkdownNote",
+      "pos": [
+        3780,
+        1020
+      ],
+      "size": [
+        900,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "Example Prompt · Jewelry",
+      "widgets_values": [
+        "# 💍 Jewelry\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our handmade necklace, the Aurora Moonstone Pendant by Solenne Jewelry. @image1 shows the whole necklace and @image2 shows a close-up of the stone. Price $145. Slogan: Carry the moonlight. Must mention: sterling silver with a genuine rainbow moonstone, 18 inch chain, arrives in a gift box. Style: luxury jewelry photography, soft glowing light, cream, silver and blush tones, elegant and minimal. Make these pictures: the necklace on a black velvet neck bust stand; the pendant lying on a white marble slab with soft shadows; the necklace in an open gift box with a satin ribbon; a close-up of a woman wearing the necklace, showing her neck and collarbone in warm evening light; the same woman wearing it at a candle-lit dinner; a macro shot of the moonstone with its blue flash; the necklace on its own, hanging on a jewelry stand on a vanity table next to rings and earrings, with no person in the picture."
+      ],
+      "widgets_values_named": {
+        "text": "# 💍 Jewelry\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our handmade necklace, the Aurora Moonstone Pendant by Solenne Jewelry. @image1 shows the whole necklace and @image2 shows a close-up of the stone. Price $145. Slogan: Carry the moonlight. Must mention: sterling silver with a genuine rainbow moonstone, 18 inch chain, arrives in a gift box. Style: luxury jewelry photography, soft glowing light, cream, silver and blush tones, elegant and minimal. Make these pictures: the necklace on a black velvet neck bust stand; the pendant lying on a white marble slab with soft shadows; the necklace in an open gift box with a satin ribbon; a close-up of a woman wearing the necklace, showing her neck and collarbone in warm evening light; the same woman wearing it at a candle-lit dinner; a macro shot of the moonstone with its blue flash; the necklace on its own, hanging on a jewelry stand on a vanity table next to rings and earrings, with no person in the picture."
+      },
+      "color": "#4A432E",
+      "bgcolor": "#5E553A"
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      2,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      2,
+      3,
+      3,
+      1,
+      "IMAGE"
+    ],
+    [
+      3,
+      2,
+      4,
+      3,
+      2,
+      "IMAGE"
+    ],
+    [
+      4,
+      2,
+      5,
+      3,
+      3,
+      "IMAGE"
+    ],
+    [
+      5,
+      2,
+      6,
+      3,
+      4,
+      "IMAGE"
+    ],
+    [
+      6,
+      2,
+      7,
+      3,
+      5,
+      "IMAGE"
+    ],
+    [
+      7,
+      2,
+      8,
+      3,
+      6,
+      "IMAGE"
+    ],
+    [
+      8,
+      2,
+      9,
+      3,
+      7,
+      "IMAGE"
+    ],
+    [
+      9,
+      4,
+      0,
+      5,
+      0,
+      "STRING"
+    ],
+    [
+      10,
+      3,
+      1,
+      5,
+      2,
+      "STRING"
+    ],
+    [
+      11,
+      3,
+      2,
+      5,
+      3,
+      "BOOLEAN"
+    ],
+    [
+      12,
+      2,
+      0,
+      5,
+      4,
+      "STRING"
+    ],
+    [
+      14,
+      5,
+      10,
+      6,
+      0,
+      "STRING"
+    ],
+    [
+      19,
+      7,
+      1,
+      11,
+      0,
+      "CLIP"
+    ],
+    [
+      20,
+      10,
+      0,
+      11,
+      1,
+      "CLIP"
+    ],
+    [
+      21,
+      5,
+      6,
+      11,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      22,
+      5,
+      8,
+      12,
+      0,
+      "BOOLEAN"
+    ],
+    [
+      23,
+      5,
+      7,
+      12,
+      1,
+      "STRING"
+    ],
+    [
+      24,
+      7,
+      1,
+      12,
+      2,
+      "CLIP"
+    ],
+    [
+      25,
+      3,
+      0,
+      12,
+      3,
+      "SENSENOVA_REFS"
+    ],
+    [
+      26,
+      5,
+      0,
+      13,
+      0,
+      "STRING"
+    ],
+    [
+      27,
+      12,
+      0,
+      13,
+      1,
+      "STRING"
+    ],
+    [
+      28,
+      13,
+      1,
+      14,
+      0,
+      "STRING"
+    ],
+    [
+      29,
+      5,
+      1,
+      15,
+      2,
+      "STRING"
+    ],
+    [
+      30,
+      15,
+      3,
+      16,
+      0,
+      "STRING"
+    ],
+    [
+      31,
+      5,
+      5,
+      17,
+      0,
+      "BOOLEAN"
+    ],
+    [
+      32,
+      16,
+      0,
+      17,
+      1,
+      "STRING"
+    ],
+    [
+      33,
+      16,
+      1,
+      17,
+      2,
+      "STRING"
+    ],
+    [
+      34,
+      16,
+      2,
+      17,
+      3,
+      "STRING"
+    ],
+    [
+      35,
+      11,
+      0,
+      17,
+      4,
+      "CLIP"
+    ],
+    [
+      36,
+      3,
+      0,
+      17,
+      5,
+      "SENSENOVA_REFS"
+    ],
+    [
+      37,
+      16,
+      7,
+      17,
+      6,
+      "INT"
+    ],
+    [
+      104,
+      44,
+      0,
+      45,
+      0,
+      "IMAGE"
+    ],
+    [
+      105,
+      5,
+      0,
+      45,
+      1,
+      "STRING"
+    ],
+    [
+      106,
+      13,
+      0,
+      45,
+      2,
+      "STRING"
+    ],
+    [
+      107,
+      45,
+      0,
+      46,
+      0,
+      "IMAGE"
+    ],
+    [
+      108,
+      45,
+      3,
+      47,
+      0,
+      "STRING"
+    ],
+    [
+      109,
+      45,
+      2,
+      48,
+      0,
+      "STRING"
+    ],
+    [
+      110,
+      2,
+      0,
+      49,
+      0,
+      "STRING"
+    ],
+    [
+      111,
+      7,
+      1,
+      49,
+      1,
+      "CLIP"
+    ],
+    [
+      112,
+      3,
+      0,
+      49,
+      2,
+      "SENSENOVA_REFS"
+    ],
+    [
+      113,
+      49,
+      0,
+      5,
+      1,
+      "STRING"
+    ],
+    [
+      114,
+      50,
+      0,
+      52,
+      0,
+      "MODEL"
+    ],
+    [
+      115,
+      51,
+      0,
+      52,
+      1,
+      "CLIP"
+    ],
+    [
+      116,
+      52,
+      1,
+      54,
+      0,
+      "CLIP"
+    ],
+    [
+      117,
+      51,
+      0,
+      55,
+      1,
+      "CLIP"
+    ],
+    [
+      118,
+      17,
+      0,
+      54,
+      1,
+      "STRING"
+    ],
+    [
+      119,
+      16,
+      4,
+      54,
+      2,
+      "INT"
+    ],
+    [
+      120,
+      16,
+      4,
+      57,
+      0,
+      "INT"
+    ],
+    [
+      121,
+      16,
+      4,
+      58,
+      0,
+      "INT"
+    ],
+    [
+      122,
+      16,
+      5,
+      54,
+      3,
+      "INT"
+    ],
+    [
+      123,
+      16,
+      5,
+      57,
+      1,
+      "INT"
+    ],
+    [
+      124,
+      16,
+      5,
+      58,
+      1,
+      "INT"
+    ],
+    [
+      125,
+      16,
+      7,
+      54,
+      4,
+      "INT"
+    ],
+    [
+      126,
+      16,
+      7,
+      59,
+      0,
+      "INT"
+    ],
+    [
+      127,
+      2,
+      2,
+      54,
+      6,
+      "IMAGE"
+    ],
+    [
+      128,
+      2,
+      2,
+      56,
+      3,
+      "IMAGE"
+    ],
+    [
+      129,
+      2,
+      3,
+      54,
+      7,
+      "IMAGE"
+    ],
+    [
+      130,
+      2,
+      3,
+      56,
+      4,
+      "IMAGE"
+    ],
+    [
+      131,
+      2,
+      4,
+      54,
+      8,
+      "IMAGE"
+    ],
+    [
+      132,
+      2,
+      4,
+      56,
+      5,
+      "IMAGE"
+    ],
+    [
+      133,
+      2,
+      5,
+      54,
+      9,
+      "IMAGE"
+    ],
+    [
+      134,
+      2,
+      5,
+      56,
+      6,
+      "IMAGE"
+    ],
+    [
+      135,
+      2,
+      6,
+      54,
+      10,
+      "IMAGE"
+    ],
+    [
+      136,
+      2,
+      6,
+      56,
+      7,
+      "IMAGE"
+    ],
+    [
+      137,
+      2,
+      7,
+      54,
+      11,
+      "IMAGE"
+    ],
+    [
+      138,
+      2,
+      7,
+      56,
+      8,
+      "IMAGE"
+    ],
+    [
+      139,
+      2,
+      8,
+      54,
+      12,
+      "IMAGE"
+    ],
+    [
+      140,
+      2,
+      8,
+      56,
+      9,
+      "IMAGE"
+    ],
+    [
+      141,
+      2,
+      9,
+      54,
+      13,
+      "IMAGE"
+    ],
+    [
+      142,
+      2,
+      9,
+      56,
+      10,
+      "IMAGE"
+    ],
+    [
+      143,
+      54,
+      0,
+      55,
+      0,
+      "STRING"
+    ],
+    [
+      144,
+      55,
+      0,
+      56,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      145,
+      53,
+      0,
+      56,
+      2,
+      "VAE"
+    ],
+    [
+      146,
+      50,
+      0,
+      61,
+      0,
+      "MODEL"
+    ],
+    [
+      147,
+      56,
+      0,
+      61,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      148,
+      59,
+      0,
+      62,
+      0,
+      "NOISE"
+    ],
+    [
+      149,
+      61,
+      0,
+      62,
+      1,
+      "GUIDER"
+    ],
+    [
+      150,
+      60,
+      0,
+      62,
+      2,
+      "SAMPLER"
+    ],
+    [
+      151,
+      58,
+      0,
+      62,
+      3,
+      "SIGMAS"
+    ],
+    [
+      152,
+      57,
+      0,
+      62,
+      4,
+      "LATENT"
+    ],
+    [
+      153,
+      62,
+      0,
+      63,
+      0,
+      "LATENT"
+    ],
+    [
+      154,
+      53,
+      0,
+      63,
+      1,
+      "VAE"
+    ],
+    [
+      155,
+      63,
+      0,
+      44,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "1. START HERE · Photos & Your Prompt",
+      "bounding": [
+        0,
+        0,
+        1000,
+        2270
+      ],
+      "color": "#1D4B5A",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "2. WHERE YOU SELL & PRODUCT BRIEF (Optional)",
+      "bounding": [
+        1040,
+        0,
+        720,
+        2270
+      ],
+      "color": "#1F4A66",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "3. SENSENOVA BRIEF, PROMPT ENHANCER & COPYWRITER (nothing to set here)",
+      "bounding": [
+        1840,
+        0,
+        660,
+        2270
+      ],
+      "color": "#3F335E",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "4. RENDER ENGINE · Ideogram 4.6 · One Picture at a Time (nothing to set here)",
+      "bounding": [
+        0,
+        2330,
+        2760,
+        1370
+      ],
+      "color": "#233E63",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "5. RESULTS · Contact Sheet, Listing Copy & ZIP",
+      "bounding": [
+        2560,
+        0,
+        1140,
+        2270
+      ],
+      "color": "#184D3D",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "4A. Ideogram 4.6 Models",
+      "bounding": [
+        480,
+        2380,
+        480,
+        820
+      ],
+      "color": "#3F335E",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "4B. Magic Prompt, Your Photos & Render",
+      "bounding": [
+        960,
+        2380,
+        1760,
+        1060
+      ],
+      "color": "#5E431E",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "EXAMPLE PROMPTS · Copy One Into the Canvas",
+      "bounding": [
+        3740,
+        0,
+        980,
+        1500
+      ],
+      "color": "#5E3A50",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.5,
+      "offset": [
+        60,
+        100
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "geekatplay_brand": {
+      "studio": "Geekatplay Studio",
+      "author": "Vladimir Chopine",
+      "website": "https://geekatplay.com",
+      "youtube": "https://www.youtube.com/@geekatplay",
+      "package": "ComfyUI-Geekatplay-MarketingPacker",
+      "version": "1.5.0"
+    },
+    "linkPresentation": {
+      "10": {
+        "hidden": true,
+        "label": "photo_catalog"
+      },
+      "11": {
+        "hidden": true,
+        "label": "has_photos"
+      },
+      "12": {
+        "hidden": true,
+        "label": "canvas_prompt"
+      },
+      "19": {
+        "hidden": true,
+        "label": "sensenova_clip"
+      },
+      "21": {
+        "hidden": true,
+        "label": "PE LLM on/off"
+      },
+      "22": {
+        "hidden": true,
+        "label": "copywriter on/off"
+      },
+      "23": {
+        "hidden": true,
+        "label": "copy_prompt"
+      },
+      "24": {
+        "hidden": true,
+        "label": "sensenova_clip"
+      },
+      "25": {
+        "hidden": true,
+        "label": "product_photos"
+      },
+      "26": {
+        "hidden": true,
+        "label": "plan"
+      },
+      "29": {
+        "hidden": true,
+        "label": "asset_tasks"
+      },
+      "31": {
+        "hidden": true,
+        "label": "PE on/off"
+      },
+      "35": {
+        "hidden": true,
+        "label": "pe_llm"
+      },
+      "36": {
+        "hidden": true,
+        "label": "product_photos"
+      },
+      "104": {
+        "hidden": true,
+        "label": "finished_images"
+      },
+      "105": {
+        "hidden": true,
+        "label": "plan"
+      },
+      "106": {
+        "hidden": true,
+        "label": "listing_copy"
+      },
+      "110": {
+        "hidden": true,
+        "label": "canvas_prompt"
+      },
+      "111": {
+        "hidden": true,
+        "label": "sensenova_clip"
+      },
+      "112": {
+        "hidden": true,
+        "label": "product_photos"
+      },
+      "118": {
+        "hidden": true,
+        "label": "scene_prompt"
+      },
+      "127": {
+        "hidden": true,
+        "label": "photo 1"
+      },
+      "128": {
+        "hidden": true,
+        "label": "photo 1"
+      },
+      "129": {
+        "hidden": true,
+        "label": "photo 2"
+      },
+      "130": {
+        "hidden": true,
+        "label": "photo 2"
+      },
+      "131": {
+        "hidden": true,
+        "label": "photo 3"
+      },
+      "132": {
+        "hidden": true,
+        "label": "photo 3"
+      },
+      "133": {
+        "hidden": true,
+        "label": "photo 4"
+      },
+      "134": {
+        "hidden": true,
+        "label": "photo 4"
+      },
+      "135": {
+        "hidden": true,
+        "label": "photo 5"
+      },
+      "136": {
+        "hidden": true,
+        "label": "photo 5"
+      },
+      "137": {
+        "hidden": true,
+        "label": "photo 6"
+      },
+      "138": {
+        "hidden": true,
+        "label": "photo 6"
+      },
+      "139": {
+        "hidden": true,
+        "label": "photo 7"
+      },
+      "140": {
+        "hidden": true,
+        "label": "photo 7"
+      },
+      "141": {
+        "hidden": true,
+        "label": "photo 8"
+      },
+      "142": {
+        "hidden": true,
+        "label": "photo 8"
+      }
+    }
+  },
+  "version": 0.4
+}

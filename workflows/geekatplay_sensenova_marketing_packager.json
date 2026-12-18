@@ -1,7 +1,7 @@
 {
   "id": "b7c4f920-8e3d-4a91-9d2e-6a8f1b4c2026",
   "revision": 0,
-  "last_node_id": 49,
+  "last_node_id": 52,
   "last_link_id": 113,
   "nodes": [
     {
@@ -25,10 +25,10 @@
       },
       "title": "How It Works, Model Downloads & Folders",
       "widgets_values": [
-        "# Geekatplay Studio · SenseNova U1.6 Marketing Packager\n**Created by Vladimir Chopine · [geekatplay.com](https://geekatplay.com) · [@geekatplay](https://www.youtube.com/@geekatplay)**\n\n## You only need three steps\n1. **Drop your photos** on the Canvas (or none) and **write what you want** in its prompt box: the product, the pictures, the slogan, the price, anything buyers must know.\n2. **Tick your shops** in Bay 2.\n3. **Run.** Smart Brief reads your prompt and photos, fills in the Product Brief and plans one picture for every scene you asked for.\n\n## Optional\n- **Read My Prompt & Fill These Fields** (button in the Product Brief) fills the fields without rendering, so you can check them first.\n- **Type in any field** to set it yourself. A typed value always wins, an empty field goes back to automatic, `-` means none.\n- **Product Type / Template** adds a ready-made look. With no prompt at all it supplies the product text and staging too.\n- **Draft Turbo Mode** ON is the quick preview (8 steps). Turn it OFF for final quality (50 steps + self-correction on text ads).\n\n## Model Download Links\n- **Checkpoint (`models/checkpoints/`):** [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors)\n- **8-Step Turbo LoRA (`models/loras/`):** [sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors)\n- **Stage #1 PE LLM (`models/text_encoders/`, optional):** [qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors) *(or set `Use Dedicated PE LLM = OFF` to use SenseNova's built-in VLM)*\n\n## Model Storage Location\n```\n📂 ComfyUI/\n└── 📂 models/\n    ├── 📂 checkpoints/\n    │   └── sensenova_u1.6_8b_mot_int8_convrot.safetensors\n    ├── 📂 loras/\n    │   └── sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors\n    └── 📂 text_encoders/\n        └── qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors\n```"
+        "# Geekatplay Studio · SenseNova U1.6 Marketing Packager\n**Created by Vladimir Chopine · [geekatplay.com](https://geekatplay.com) · [@geekatplay](https://www.youtube.com/@geekatplay)**\n\n## You only need three steps\n1. **Drop your photos** on the Canvas (or none) and **write what you want** in its prompt box: the product, the pictures, the slogan, the price, anything buyers must know.\n2. **Tick your shops** in Bay 2.\n3. **Run.** Smart Brief reads your prompt and photos, fills in the Product Brief and plans one picture for every scene you asked for.\n\n**Need ideas?** The *EXAMPLE PROMPTS* column on the far right has ready-made prompts for clothing, 3D prints and jewelry. Copy one into the Canvas prompt box, drop your two photos, and change the names, price and pictures to yours.\n\n## Optional\n- **Read My Prompt & Fill These Fields** (button in the Product Brief) fills the fields without rendering, so you can check them first.\n- **Type in any field** to set it yourself. A typed value always wins, an empty field goes back to automatic, `-` means none.\n- **Product Type / Template** adds a ready-made look. With no prompt at all it supplies the product text and staging too.\n- **Draft Turbo Mode** ON is the quick preview (8 steps). Turn it OFF for final quality (50 steps + self-correction on text ads).\n\n## Model Download Links\n- **Checkpoint (`models/checkpoints/`):** [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors)\n- **8-Step Turbo LoRA (`models/loras/`):** [sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors)\n- **Stage #1 PE LLM (`models/text_encoders/`, optional):** [qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors) *(or set `Use Dedicated PE LLM = OFF` to use SenseNova's built-in VLM)*\n\n## Model Storage Location\n```\n📂 ComfyUI/\n└── 📂 models/\n    ├── 📂 checkpoints/\n    │   └── sensenova_u1.6_8b_mot_int8_convrot.safetensors\n    ├── 📂 loras/\n    │   └── sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors\n    └── 📂 text_encoders/\n        └── qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors\n```"
       ],
       "widgets_values_named": {
-        "text": "# Geekatplay Studio · SenseNova U1.6 Marketing Packager\n**Created by Vladimir Chopine · [geekatplay.com](https://geekatplay.com) · [@geekatplay](https://www.youtube.com/@geekatplay)**\n\n## You only need three steps\n1. **Drop your photos** on the Canvas (or none) and **write what you want** in its prompt box: the product, the pictures, the slogan, the price, anything buyers must know.\n2. **Tick your shops** in Bay 2.\n3. **Run.** Smart Brief reads your prompt and photos, fills in the Product Brief and plans one picture for every scene you asked for.\n\n## Optional\n- **Read My Prompt & Fill These Fields** (button in the Product Brief) fills the fields without rendering, so you can check them first.\n- **Type in any field** to set it yourself. A typed value always wins, an empty field goes back to automatic, `-` means none.\n- **Product Type / Template** adds a ready-made look. With no prompt at all it supplies the product text and staging too.\n- **Draft Turbo Mode** ON is the quick preview (8 steps). Turn it OFF for final quality (50 steps + self-correction on text ads).\n\n## Model Download Links\n- **Checkpoint (`models/checkpoints/`):** [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors)\n- **8-Step Turbo LoRA (`models/loras/`):** [sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors)\n- **Stage #1 PE LLM (`models/text_encoders/`, optional):** [qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors) *(or set `Use Dedicated PE LLM = OFF` to use SenseNova's built-in VLM)*\n\n## Model Storage Location\n```\n📂 ComfyUI/\n└── 📂 models/\n    ├── 📂 checkpoints/\n    │   └── sensenova_u1.6_8b_mot_int8_convrot.safetensors\n    ├── 📂 loras/\n    │   └── sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors\n    └── 📂 text_encoders/\n        └── qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors\n```"
+        "text": "# Geekatplay Studio · SenseNova U1.6 Marketing Packager\n**Created by Vladimir Chopine · [geekatplay.com](https://geekatplay.com) · [@geekatplay](https://www.youtube.com/@geekatplay)**\n\n## You only need three steps\n1. **Drop your photos** on the Canvas (or none) and **write what you want** in its prompt box: the product, the pictures, the slogan, the price, anything buyers must know.\n2. **Tick your shops** in Bay 2.\n3. **Run.** Smart Brief reads your prompt and photos, fills in the Product Brief and plans one picture for every scene you asked for.\n\n**Need ideas?** The *EXAMPLE PROMPTS* column on the far right has ready-made prompts for clothing, 3D prints and jewelry. Copy one into the Canvas prompt box, drop your two photos, and change the names, price and pictures to yours.\n\n## Optional\n- **Read My Prompt & Fill These Fields** (button in the Product Brief) fills the fields without rendering, so you can check them first.\n- **Type in any field** to set it yourself. A typed value always wins, an empty field goes back to automatic, `-` means none.\n- **Product Type / Template** adds a ready-made look. With no prompt at all it supplies the product text and staging too.\n- **Draft Turbo Mode** ON is the quick preview (8 steps). Turn it OFF for final quality (50 steps + self-correction on text ads).\n\n## Model Download Links\n- **Checkpoint (`models/checkpoints/`):** [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors)\n- **8-Step Turbo LoRA (`models/loras/`):** [sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors)\n- **Stage #1 PE LLM (`models/text_encoders/`, optional):** [qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors) *(or set `Use Dedicated PE LLM = OFF` to use SenseNova's built-in VLM)*\n\n## Model Storage Location\n```\n📂 ComfyUI/\n└── 📂 models/\n    ├── 📂 checkpoints/\n    │   └── sensenova_u1.6_8b_mot_int8_convrot.safetensors\n    ├── 📂 loras/\n    │   └── sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors\n    └── 📂 text_encoders/\n        └── qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors\n```"
       },
       "color": "#163742",
       "bgcolor": "#1F4C5B"
@@ -374,11 +374,11 @@
       "type": "SenseNovaPlatformSelector",
       "pos": [
         1080,
-        820
+        850
       ],
       "size": [
         640,
-        810
+        830
       ],
       "flags": {},
       "order": 5,
@@ -538,7 +538,8 @@
         true,
         "",
         "auto (production + text only)",
-        ""
+        "",
+        "SenseNova U1.6"
       ],
       "widgets_values_named": {
         "prompt_template": "Auto (Match My Prompt)",
@@ -559,7 +560,8 @@
         "use_dedicated_pe_llm": true,
         "creative_direction": "",
         "self_correction_policy": "auto (production + text only)",
-        "custom_platforms_path": ""
+        "custom_platforms_path": "",
+        "image_model": "SenseNova U1.6"
       },
       "color": "#1A3E57",
       "bgcolor": "#235375"
@@ -569,11 +571,11 @@
       "type": "PreviewAny",
       "pos": [
         1080,
-        1710
+        1740
       ],
       "size": [
         640,
-        520
+        490
       ],
       "flags": {},
       "order": 6,
@@ -901,7 +903,7 @@
       ],
       "size": [
         540,
-        270
+        320
       ],
       "flags": {},
       "order": 12,
@@ -975,7 +977,7 @@
       "type": "SenseNovaCopyGenerator",
       "pos": [
         1900,
-        1390
+        1420
       ],
       "size": [
         540,
@@ -1027,11 +1029,11 @@
       "type": "PreviewAny",
       "pos": [
         1900,
-        1550
+        1580
       ],
       "size": [
         540,
-        680
+        650
       ],
       "flags": {},
       "order": 14,
@@ -3130,7 +3132,7 @@
       ],
       "size": [
         640,
-        170
+        220
       ],
       "flags": {},
       "order": 4,
@@ -3183,6 +3185,93 @@
         "seed": 42,
         "control_after_generate": "fixed"
       }
+    },
+    {
+      "id": 50,
+      "type": "MarkdownNote",
+      "pos": [
+        3780,
+        60
+      ],
+      "size": [
+        900,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "Example Prompt · Clothing / Dress",
+      "widgets_values": [
+        "# 👗 Clothing / Dress\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our new summer dress, the Seraphina Linen Wrap Dress by Lunaveil Atelier. @image1 shows the front of the dress and @image2 shows the back and the linen fabric up close. Price $89. Slogan: Summer starts here. Must mention: 100% European linen, sizes XS to XXL, free returns within 30 days. Style: editorial fashion photography, soft natural daylight, warm sand, cream and sage green colors, airy and elegant. Make these pictures: the dress on a dress form mannequin in a bright sunlit studio; the dress hanging on a wooden hanger against a white linen wall; a flat lay of the folded dress with a straw hat, leather sandals and sunglasses; a young woman wearing the dress walking along a beach boardwalk at golden hour; the same woman wearing it at an outdoor café table, laughing with a friend; a close-up of the wrap tie and the linen texture; the back of the dress on the mannequin; the dress on a clothing rack in a small boutique with soft window light."
+      ],
+      "widgets_values_named": {
+        "text": "# 👗 Clothing / Dress\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our new summer dress, the Seraphina Linen Wrap Dress by Lunaveil Atelier. @image1 shows the front of the dress and @image2 shows the back and the linen fabric up close. Price $89. Slogan: Summer starts here. Must mention: 100% European linen, sizes XS to XXL, free returns within 30 days. Style: editorial fashion photography, soft natural daylight, warm sand, cream and sage green colors, airy and elegant. Make these pictures: the dress on a dress form mannequin in a bright sunlit studio; the dress hanging on a wooden hanger against a white linen wall; a flat lay of the folded dress with a straw hat, leather sandals and sunglasses; a young woman wearing the dress walking along a beach boardwalk at golden hour; the same woman wearing it at an outdoor café table, laughing with a friend; a close-up of the wrap tie and the linen texture; the back of the dress on the mannequin; the dress on a clothing rack in a small boutique with soft window light."
+      },
+      "color": "#4A2E3F",
+      "bgcolor": "#5E3A50"
+    },
+    {
+      "id": 51,
+      "type": "MarkdownNote",
+      "pos": [
+        3780,
+        540
+      ],
+      "size": [
+        900,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "Example Prompt · 3D Printed Miniature",
+      "widgets_values": [
+        "# 🐉 3D Printed Miniature\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are my 3D printable miniature, the Ironbark Dwarf Ranger, a small 32 mm tabletop figure that fits on a fingertip. @image1 shows it painted and @image2 shows the unpainted gray print. Price $7.50. Slogan: Print it, paint it, play it. Must mention: digital STL download only, presupported files, no physical item is shipped. Style: cozy hobby room, warm lamp light, rich fantasy colors, macro product photography with a shallow depth of field. Make these pictures: the painted figure on a round display stand in front of a dark backdrop; the gray unpainted print still on the 3D printer build plate right after printing; the half-painted figure on a hobby desk next to paint pots and a fine brush; a hand holding the tiny figure between two fingers to show how small it is; the small figure on a tabletop game board among other miniatures and dice; a father and his daughter painting the tiny figure together at a crafting table; three copies of the figure in different paint schemes standing in a row on a shelf."
+      ],
+      "widgets_values_named": {
+        "text": "# 🐉 3D Printed Miniature\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are my 3D printable miniature, the Ironbark Dwarf Ranger, a small 32 mm tabletop figure that fits on a fingertip. @image1 shows it painted and @image2 shows the unpainted gray print. Price $7.50. Slogan: Print it, paint it, play it. Must mention: digital STL download only, presupported files, no physical item is shipped. Style: cozy hobby room, warm lamp light, rich fantasy colors, macro product photography with a shallow depth of field. Make these pictures: the painted figure on a round display stand in front of a dark backdrop; the gray unpainted print still on the 3D printer build plate right after printing; the half-painted figure on a hobby desk next to paint pots and a fine brush; a hand holding the tiny figure between two fingers to show how small it is; the small figure on a tabletop game board among other miniatures and dice; a father and his daughter painting the tiny figure together at a crafting table; three copies of the figure in different paint schemes standing in a row on a shelf."
+      },
+      "color": "#2E3F4A",
+      "bgcolor": "#3A505E"
+    },
+    {
+      "id": 52,
+      "type": "MarkdownNote",
+      "pos": [
+        3780,
+        1020
+      ],
+      "size": [
+        900,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "title": "Example Prompt · Jewelry",
+      "widgets_values": [
+        "# 💍 Jewelry\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our handmade necklace, the Aurora Moonstone Pendant by Solenne Jewelry. @image1 shows the whole necklace and @image2 shows a close-up of the stone. Price $145. Slogan: Carry the moonlight. Must mention: sterling silver with a genuine rainbow moonstone, 18 inch chain, arrives in a gift box. Style: luxury jewelry photography, soft glowing light, cream, silver and blush tones, elegant and minimal. Make these pictures: the necklace on a black velvet neck bust stand; the pendant lying on a white marble slab with soft shadows; the necklace in an open gift box with a satin ribbon; a close-up of a woman wearing the necklace, showing her neck and collarbone in warm evening light; the same woman wearing it at a candle-lit dinner; a macro shot of the moonstone with its blue flash; the necklace on its own, hanging on a jewelry stand on a vanity table next to rings and earrings, with no person in the picture."
+      ],
+      "widgets_values_named": {
+        "text": "# 💍 Jewelry\nDrop two photos of your product on the Canvas, copy the prompt below into the Canvas prompt box and replace the names, price and pictures with yours. Every picture listed becomes one image, as many as your shops have slots.\n\n> @image1 and @image2 are our handmade necklace, the Aurora Moonstone Pendant by Solenne Jewelry. @image1 shows the whole necklace and @image2 shows a close-up of the stone. Price $145. Slogan: Carry the moonlight. Must mention: sterling silver with a genuine rainbow moonstone, 18 inch chain, arrives in a gift box. Style: luxury jewelry photography, soft glowing light, cream, silver and blush tones, elegant and minimal. Make these pictures: the necklace on a black velvet neck bust stand; the pendant lying on a white marble slab with soft shadows; the necklace in an open gift box with a satin ribbon; a close-up of a woman wearing the necklace, showing her neck and collarbone in warm evening light; the same woman wearing it at a candle-lit dinner; a macro shot of the moonstone with its blue flash; the necklace on its own, hanging on a jewelry stand on a vanity table next to rings and earrings, with no person in the picture."
+      },
+      "color": "#4A432E",
+      "bgcolor": "#5E553A"
     }
   ],
   "links": [
@@ -4187,6 +4276,19 @@
       "color": "#1D3554",
       "font_size": 24,
       "flags": {}
+    },
+    {
+      "id": 9,
+      "title": "EXAMPLE PROMPTS · Copy One Into the Canvas",
+      "bounding": [
+        3740,
+        0,
+        980,
+        1500
+      ],
+      "color": "#5E3A50",
+      "font_size": 24,
+      "flags": {}
     }
   ],
   "config": {},
@@ -4205,7 +4307,7 @@
       "website": "https://geekatplay.com",
       "youtube": "https://www.youtube.com/@geekatplay",
       "package": "ComfyUI-Geekatplay-MarketingPacker",
-      "version": "1.4.0"
+      "version": "1.5.0"
     },
     "linkPresentation": {
       "10": {

@@ -6,7 +6,7 @@ By [Geekatplay Studio](https://geekatplay.com) (Vladimir Chopine) · [YouTube @g
 
 ![One photo and one prompt on the left, finished ads on the right](docs/images/hero.jpg)
 
-Everything runs on your own computer with **SenseNova-U1.6-8B-MoT**. No cloud, no subscription, no extra Python packages.
+Everything runs on your own computer with **SenseNova-U1.6-8B-MoT**, or with **Ideogram 4.6** drawing the pictures. No cloud, no subscription, no extra Python packages.
 
 ---
 
@@ -72,6 +72,8 @@ What Smart Brief made of it, with every field left blank:
 
 A short prompt works too: `blue speckled coffee mug, handmade by Clay & Co, 25 dollars, free shipping over $50, cozy kitchen morning light`. So does a photo with no prompt at all.
 
+Both workflows include an **EXAMPLE PROMPTS** column on the far right, with full prompts for a dress, a 3D printed miniature and a necklace. Each one names the product and gives the price, slogan, must-mention line, brand and style, plus a list of shots with the product on a stand and in use. Copy one, drop two photos of your product, and change the details to yours.
+
 **Who wins when sources disagree:** what you type in a field, then your prompt, then the template. A price or brand you never wrote is dropped, not guessed.
 
 ## Shops and channels
@@ -102,7 +104,14 @@ git clone https://github.com/GeekatplayStudio/ComfyUI-Geekatplay-MarketingPacker
 git clone https://github.com/GeekatplayStudio/ComfyUI-Canvas.git ComfyUI-Geekatplay-Canvas
 ```
 
-Restart ComfyUI, then open [`workflows/geekatplay_sensenova_marketing_packager.json`](workflows/geekatplay_sensenova_marketing_packager.json) by dragging it into the window. [Geekatplay Canvas](https://github.com/GeekatplayStudio/ComfyUI-Canvas) is the photo and prompt area in Bay 1.
+Restart ComfyUI, then drag one of the two workflows into the window. They work the same way and differ only in the model that draws the pictures:
+
+| Workflow | Pictures drawn by |
+| --- | --- |
+| [`geekatplay_sensenova_marketing_packager.json`](workflows/geekatplay_sensenova_marketing_packager.json) | SenseNova U1.6 |
+| [`geekatplay_ideogram_marketing_packager.json`](workflows/geekatplay_ideogram_marketing_packager.json) | Ideogram 4.6 |
+
+In both, SenseNova reads your prompt, plans the scenes and writes the listing text. [Geekatplay Canvas](https://github.com/GeekatplayStudio/ComfyUI-Canvas) is the photo and prompt area in Bay 1.
 
 ## Models
 
@@ -111,6 +120,17 @@ Restart ComfyUI, then open [`workflows/geekatplay_sensenova_marketing_packager.j
 | [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors) | `checkpoints/` | Yes: images, Smart Brief and copywriter |
 | [sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors) | `loras/` | For Draft Turbo Mode |
 | [qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors) | `text_encoders/` | For the Prompt Enhancer |
+
+The Ideogram workflow also needs these:
+
+| File | Folder in `ComfyUI/models/` |
+| --- | --- |
+| [ideogram_4.6_int8_convrot.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors) (accept the terms on Hugging Face first) | `diffusion_models/` |
+| [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors) | `text_encoders/` |
+| [qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors) | `loras/` |
+| [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors) | `vae/` |
+
+It doesn't need the SenseNova Turbo LoRA.
 
 Built and tested on an RTX 3090 with 24 GB.
 
@@ -126,11 +146,11 @@ Every field is optional. A filled-in value that came from the AI stays automatic
 | **Slogan / Offer** | Second line on ads |
 | **Must Mention** | Small line on ads, and always in the listing text, such as "STL download only" |
 | **Brand** | Brand credit on social, Etsy, Gumroad and book images |
-| **Draft Turbo Mode** | On for quick previews, off for final quality |
+| **Draft Turbo Mode** | On for quick previews, off for final quality. SenseNova only |
 | **Stage #1 Prompt Enhancer** | Writes a detailed image prompt for each picture |
 | **AI Copywriter** | Listing text by AI, or simple built-in text when off |
 
-*Show advanced inputs* adds the description, visual style, output folder, price badge switch and the self-correction setting.
+*Show advanced inputs* adds the description, visual style, output folder, price badge switch, the self-correction setting and **Image Model**. Each workflow sets Image Model to match its model, so leave it as it is.
 
 Prefer to do it by hand? Turn off **Read My Prompt** on Smart Brief. Only your typed fields and the template are used, and no AI reads the prompt.
 
@@ -151,6 +171,8 @@ Edit [`prompt_templates.json`](prompt_templates.json) to add your own, and [`pla
 | **Draft Turbo off** | 50 steps, plus up to 4 self-correction passes on images with text | Final images |
 
 The pack on this page (8 draft images, prompt enhancer and copywriter on) took 21 minutes on an RTX 3090 that was sharing its memory with another program. Final quality takes several times longer.
+
+**Ideogram 4.6** has no draft mode. It draws each picture in 12 steps at about 1 megapixel, and the export step resizes it to each shop's size. The same 8-image pack took 18 minutes with it.
 
 ## What lands in the output folder
 
@@ -190,6 +212,7 @@ All under **Geekatplay Studio/Marketing Packager**.
 - **Check images and text before you publish.** Drafts sometimes repeat a word in a headline or put stray letters in a clean shot, and the copywriter can add a claim of its own.
 - **New angles need photos.** From a single photo, side and back views mostly keep the photographed pose or come out distorted. Add a side and a back photo if you need those views.
 - **Check the Campaign Plan.** It lists every picture before rendering. The AI sometimes adds a detail or merges two scenes. Rephrase the prompt or change the Smart Brief seed.
+- **Ideogram 4.6 license.** Its model card says commercial use is allowed only under US$1M annual revenue. Read the Ideogram 4.6 Non-Commercial license on Hugging Face before you sell with it.
 - **People** are kept similar from picture to picture, but not identical.
 - **The built-in enhancer** (*Use Dedicated PE LLM* off) often returns nothing. The plain structured prompt is used then.
 

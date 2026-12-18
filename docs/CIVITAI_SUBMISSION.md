@@ -1,6 +1,6 @@
 # Civitai & Comfy Registry Submission Kit
 
-**Package:** `ComfyUI-Geekatplay-MarketingPacker` (`Geekatplay SenseNova Marketing Packager` v1.4.0)
+**Package:** `ComfyUI-Geekatplay-MarketingPacker` (`Geekatplay SenseNova Marketing Packager` v1.5.0)
 **Creator:** **Geekatplay Studio — Vladimir Chopine** ([geekatplay.com](https://geekatplay.com) · [YouTube @geekatplay](https://www.youtube.com/@geekatplay))
 
 ---

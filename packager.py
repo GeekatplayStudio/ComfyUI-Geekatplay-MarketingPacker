@@ -48,6 +48,9 @@ SENSENOVA_TARGET_PIXELS = 4_194_304
 SENSENOVA_MIN_SIDE = 512
 SENSENOVA_MAX_SIDE = 3200
 SENSENOVA_STEP = 32
+IMAGE_MODELS = ("SenseNova U1.6", "Ideogram 4.6")
+# Ideogram 4.6 renders around 1MP, the size of its reference latents and of the Ideogram 4 template.
+IDEOGRAM_TARGET_PIXELS = 1_048_576
 MAX_REFERENCE_IMAGES = 8
 MAX_SEED = 0xFFFFFFFFFFFFFFFF
 AUTO_TEMPLATE_NAME = "Auto (Match My Prompt)"
@@ -110,8 +113,8 @@ def resolve_platforms_file(custom_path: str = "", allowed_roots: Sequence[str | 
     return resolved
 
 
-def align_sensenova_dimensions(width: int, height: int, target_pixels: int = SENSENOVA_TARGET_PIXELS) -> tuple[int, int]:
-    """Compute a 32-aligned generation resolution near SenseNova U1.6's ~4MP sweet spot preserving aspect ratio."""
+def align_generation_dimensions(width: int, height: int, target_pixels: int = SENSENOVA_TARGET_PIXELS) -> tuple[int, int]:
+    """Compute a 32-aligned generation resolution near target_pixels (SenseNova U1.6's ~4MP by default) preserving aspect ratio."""
     w = max(1, int(width))
     h = max(1, int(height))
     aspect = w / h
@@ -520,6 +523,7 @@ def build_campaign_plan(
     must_mention: str = "",
     selling_points: Sequence[str] = (),
     scenes: Sequence[dict] = (),
+    image_model: str = IMAGE_MODELS[0],
 ) -> tuple[dict, list[dict]]:
     if not selected_platforms:
         raise ValueError(
@@ -582,7 +586,9 @@ def build_campaign_plan(
             export_h = int(asset["export_height"])
             raw_gen_w = int(asset.get("gen_width") or 0)
             raw_gen_h = int(asset.get("gen_height") or 0)
-            if (
+            if image_model == "Ideogram 4.6":
+                gen_w, gen_h = align_generation_dimensions(export_w, export_h, IDEOGRAM_TARGET_PIXELS)
+            elif (
                 raw_gen_w >= SENSENOVA_MIN_SIDE
                 and raw_gen_h >= SENSENOVA_MIN_SIDE
                 and raw_gen_w % SENSENOVA_STEP == 0
@@ -590,10 +596,12 @@ def build_campaign_plan(
             ):
                 gen_w, gen_h = raw_gen_w, raw_gen_h
             else:
-                gen_w, gen_h = align_sensenova_dimensions(export_w, export_h)
+                gen_w, gen_h = align_generation_dimensions(export_w, export_h)
 
             allow_text = bool(asset.get("allow_text", False))
-            if self_correction_policy == "always on":
+            if image_model == "Ideogram 4.6":
+                use_sc = False
+            elif self_correction_policy == "always on":
                 use_sc = True
             elif self_correction_policy == "always off":
                 use_sc = False
@@ -671,6 +679,7 @@ def build_campaign_plan(
         "visual_style": clean_style,
         "brand_name": clean_brand,
         "output_folder_name": folder_slug,
+        "image_model": image_model,
         "draft_turbo_mode": bool(draft_turbo_mode),
         "enable_prompt_enhancer": bool(enable_prompt_enhancer),
         "use_dedicated_pe_llm": bool(use_dedicated_pe_llm),
@@ -958,12 +967,16 @@ def build_vlm_copy_prompt(plan: dict) -> str:
     )
 
 
+def render_mode_label(plan: dict) -> str:
+    if plan.get("image_model") == "Ideogram 4.6":
+        return "Ideogram 4.6 (12 steps, Magic Prompt captions)"
+    if plan["draft_turbo_mode"]:
+        return "Draft Turbo (8 steps, CFG 1.0, 8-step LoRA)"
+    return "Production Quality (50 steps, CFG 4.0, Self-Correction on text ads)"
+
+
 def format_plan_summary(plan: dict) -> str:
-    mode_label = (
-        "TURBO DRAFT (8 steps, CFG 1.0, 8-step LoRA)"
-        if plan["draft_turbo_mode"]
-        else "PRODUCTION QUALITY (50 steps, CFG 4.0, Base Model)"
-    )
+    mode_label = render_mode_label(plan)
     ref_count = int(plan.get("reference_count", 0))
     input_label = (
         f"Multi-Reference Image-Edit ({ref_count} photo(s): @image1..@image{ref_count})"
@@ -980,7 +993,7 @@ def format_plan_summary(plan: dict) -> str:
     per_pack = plan.get("images_per_pack", 0)
     per_pack_label = "Platform Default" if not per_pack else f"{per_pack} image(s) per pack"
     lines = [
-        "Geekatplay Studio — SenseNova U1.6 Marketing Packager",
+        f"Geekatplay Studio — {plan.get('image_model', IMAGE_MODELS[0])} Marketing Packager",
         f"Template: {plan.get('template_name', 'Custom')}",
         f"Product: {plan['product_name']}  |  Price: {price_str} (On Image: {price_on_img})",
         f"Slogan: {plan.get('tagline_or_offer') or '(none)'}  |  Must Mention: {plan.get('must_mention') or '(none)'}  |  Brand: {plan.get('brand_name') or '(none)'}",
@@ -1398,6 +1411,7 @@ def save_platform_image(
 def build_contact_sheet(
     items: list[tuple[Image.Image, dict]],
     product_name: str,
+    image_model: str = IMAGE_MODELS[0],
 ) -> Image.Image:
     """Render a clean branded Geekatplay Studio visual contact sheet for ComfyUI preview and pack manifest."""
     if not items:
@@ -1418,7 +1432,7 @@ def build_contact_sheet(
 
     draw.rectangle([0, 0, sheet_w, header_h], fill=(24, 34, 46))
     draw.rectangle([0, header_h - 3, sheet_w, header_h], fill=(56, 178, 172))
-    draw.text((pad, 16), "GEEKATPLAY STUDIO  |  SENSENOVA U1.6 MARKETING PACK", fill=(104, 222, 214), font=font)
+    draw.text((pad, 16), f"GEEKATPLAY STUDIO  |  {image_model.upper()} MARKETING PACK", fill=(104, 222, 214), font=font)
     draw.text(
         (pad, 40),
         f"Product: {product_name.replace('—', '-')}  ({len(items)} Platform-Compliant Assets)  |  Vladimir Chopine · geekatplay.com",
@@ -1556,7 +1570,7 @@ def export_marketing_package(
     master_txt_path.write_text(all_listings_txt, encoding="utf-8")
     files_for_zip.append((master_txt_path, "ALL_PLATFORMS_LISTING_COPY.txt"))
 
-    contact_sheet = build_contact_sheet(sheet_items, plan["product_name"])
+    contact_sheet = build_contact_sheet(sheet_items, plan["product_name"], plan.get("image_model", IMAGE_MODELS[0]))
     if include_contact_sheet:
         sheet_path = resolve_contained_path(pack_dir, "contact_sheet.png")
         contact_sheet.save(sheet_path, format="PNG", optimize=True)
@@ -1566,9 +1580,9 @@ def export_marketing_package(
     manifest_lines = [
         f"# {plan['product_name']} — Marketing & Social Asset Package",
         "",
-        f"- **Created with:** SenseNova U1.6 Marketing Packager by **{BRAND_AUTHOR}** ({BRAND_URL})",
+        f"- **Created with:** {plan.get('image_model', IMAGE_MODELS[0])} Marketing Packager by **{BRAND_AUTHOR}** ({BRAND_URL})",
         f"- **Generated (UTC):** {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}",
-        f"- **Mode:** {'Draft Turbo (8-Step LoRA)' if plan.get('draft_turbo_mode') else 'Production Quality (50-Step + Self-Correction)'}",
+        f"- **Mode:** {render_mode_label(plan)}",
         f"- **Prompt Enhancer (PE):** {'Enabled' if plan.get('enable_prompt_enhancer') else 'Direct Structured Prompts'}",
         f"- **Input Type:** {f'Multi-Reference Image-Edit ({ref_count} photo(s))' if plan.get('has_reference_image') else 'Text-to-Marketing (Zero Ref Images)'}",
         f"- **Exported Assets:** {len(exported_records)}",

@@ -15,6 +15,7 @@ from comfy_extras.nodes_textgen import _generate_text
 
 from .packager import (
     AUTO_TEMPLATE_NAME,
+    IMAGE_MODELS,
     BRIEF_FIELDS,
     DEFAULT_TEMPLATES_PATH,
     MAX_REFERENCE_IMAGES,
@@ -578,7 +579,7 @@ class SenseNovaPlatformSelector(io.ComfyNode):
                     "draft_turbo_mode",
                     display_name="Draft Turbo Mode (ON: 8-Step LoRA · OFF: 50-Step + Self-Correction)",
                     default=True,
-                    tooltip="ON: 8-step Turbo LoRA (CFG 1.0), single-pass previews. OFF: 50-step Quality (CFG 4.0) + Native Self-Correction on text-bearing ads & covers.",
+                    tooltip="SenseNova only. ON: 8-step Turbo LoRA (CFG 1.0), single-pass previews. OFF: 50-step Quality (CFG 4.0) + Native Self-Correction on text-bearing ads & covers.",
                 ),
                 io.Boolean.Input(
                     "enable_prompt_enhancer",
@@ -654,6 +655,15 @@ class SenseNovaPlatformSelector(io.ComfyNode):
                 io.String.Input("creative_direction", multiline=True, default="", optional=True, advanced=True, tooltip="Your prompt when not using Geekatplay Canvas."),
                 io.Combo.Input("self_correction_policy", options=["auto (production + text only)", "always off", "always on"], default="auto (production + text only)", optional=True, advanced=True),
                 io.String.Input("custom_platforms_path", default="", optional=True, advanced=True),
+                io.Combo.Input(
+                    "image_model",
+                    display_name="Image Model",
+                    options=list(IMAGE_MODELS),
+                    default=IMAGE_MODELS[0],
+                    optional=True,
+                    advanced=True,
+                    tooltip="The model this workflow renders with. Sets the picture size and the labels. Ideogram 4.6 always renders in 12 steps without self-correction.",
+                ),
             ],
             outputs=[
                 io.String.Output(display_name="platform_plan"),
@@ -707,6 +717,7 @@ class SenseNovaPlatformSelector(io.ComfyNode):
         creative_direction: str = "",
         self_correction_policy: str = "auto (production + text only)",
         custom_platforms_path: str = "",
+        image_model: str = IMAGE_MODELS[0],
     ) -> io.NodeOutput:
         vendors = json.loads(vendor_selection)
         selected = [k for k in vendors["selected_platforms"] if k in PLATFORM_KEYS]
@@ -760,6 +771,7 @@ class SenseNovaPlatformSelector(io.ComfyNode):
             use_dedicated_pe_llm=use_dedicated_pe_llm,
             resize_mode=vendors["resize_mode"],
             images_per_pack=vendors["images_per_pack"],
+            image_model=image_model,
         )
         plan["ai_copywriter_enabled"] = bool(ai_copywriter_enabled)
 

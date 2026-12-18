@@ -18,6 +18,7 @@ PKG_ROOT = Path(__file__).resolve().parent.parent
 COMFY_ROOT = PKG_ROOT.parents[1]
 CANVAS_ROOT = PKG_ROOT.parent / "ComfyUI-Geekatplay-Canvas"
 WORKFLOW_PATH = PKG_ROOT / "workflows" / "geekatplay_sensenova_marketing_packager.json"
+IDEOGRAM_WORKFLOW_PATH = PKG_ROOT / "workflows" / "geekatplay_ideogram_marketing_packager.json"
 
 if str(COMFY_ROOT) not in sys.path:
     sys.path.insert(0, str(COMFY_ROOT))
@@ -506,19 +507,37 @@ class TestGeekatplayMarketingPackager(unittest.TestCase):
         self.assertLessEqual(len(bundle["platforms"]["ebay"]["title"]), 80)
         self.assertIn("Geekatplay Studio - Vladimir Chopine", md)
 
+    def test_ideogram_plan_renders_near_1mp_without_self_correction(self):
+        plan, tasks = packager.build_campaign_plan(
+            registry=packager.load_platforms_registry(), selected_platforms=["shopify", "social_media"], product_name="Ogre",
+            tagline_or_offer="Play together", product_description="Ogre", draft_turbo_mode=False, image_model="Ideogram 4.6",
+        )
+        for t in tasks:
+            self.assertEqual((t["gen_width"] % 32, t["gen_height"] % 32), (0, 0))
+            self.assertLess(abs(t["gen_width"] * t["gen_height"] / packager.IDEOGRAM_TARGET_PIXELS - 1), 0.1)
+            self.assertFalse(t["use_self_correction"])
+        self.assertIn("Ideogram 4.6 (12 steps", packager.format_plan_summary(plan))
+
     def test_workflow_layout_widget_sync_and_comfyui_validation(self):
+        models = {
+            WORKFLOW_PATH: ["sensenova_u1.6_8b_mot_int8_convrot", "sensenova_u1.6_8b_mot_8step_lora_bf16", "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot"],
+            IDEOGRAM_WORKFLOW_PATH: [
+                "sensenova_u1.6_8b_mot_int8_convrot", "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot", "ideogram_4.6_int8_convrot",
+                "qwen3vl_8b_int8_convrot", "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16", "flux2-vae",
+            ],
+        }
+        for path, names in models.items():
+            with self.subTest(workflow=path.name):
+                self._check_workflow(json.loads(path.read_text(encoding="utf-8")), names)
+
+    def _check_workflow(self, wf, model_names):
         from execution import validate_prompt
 
-        wf = json.loads(WORKFLOW_PATH.read_text(encoding="utf-8"))
         self.assertEqual(wf["extra"]["geekatplay_brand"]["author"], "Vladimir Chopine")
 
-        # 1. Verify 3 embedded HuggingFace models
-        model_nodes = [n for n in wf["nodes"] if n["properties"].get("models")]
-        self.assertEqual(len(model_nodes), 3)
-        urls = [m["url"] for n in model_nodes for m in n["properties"]["models"]]
-        self.assertTrue(any("sensenova_u1.6_8b_mot_int8_convrot.safetensors" in u for u in urls))
-        self.assertTrue(any("sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors" in u for u in urls))
-        self.assertTrue(any("qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors" in u for u in urls))
+        # 1. Verify the embedded HuggingFace models
+        urls = [m["url"] for n in wf["nodes"] for m in n["properties"].get("models", [])]
+        self.assertEqual(sorted(u.rsplit("/", 1)[1] for u in urls), sorted(f"{name}.safetensors" for name in model_names))
 
         # 2. Verify ZERO node overlaps INCLUDING 34px title bar + 20px vertical buffer!
         all_nodes = wf["nodes"]

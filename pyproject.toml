@@ -1,7 +1,7 @@
 [project]
 name = "geekatplay-marketing-packager"
 description = "Multi-platform e-commerce & social media marketing packager for SenseNova-U1.6-8B-MoT in ComfyUI. Write one prompt and drop 0-8 product photos: Smart Brief works out the name, price, slogan, must-mention note and every picture you asked for. Stage #1 LLM Prompt Enhancement (Qwen3.5-9B / Qwen3-VL / Gemma4 or SenseNova VLM), self-corrected designer typography, multimodal SEO & social copy, contact sheets, and upload-ready ZIP bundles for Shopify, Social Media (Instagram, Facebook, Reels, Pinterest), Etsy, Gumroad, eBay, Printify, Printful, CafePress, and Book Covers. Fully local, 24GB VRAM safe, zero extra pip dependencies. By Geekatplay Studio - Vladimir Chopine."
-version = "1.4.0"
+version = "1.5.0"
 license = { file = "LICENSE" }
 authors = [{ name = "Geekatplay Studio - Vladimir Chopine", email = "info@geekatplay.com" }]
 readme = "README.md"
