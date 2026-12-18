@@ -17,6 +17,7 @@ Everything runs on your own computer with **SenseNova-U1.6-8B-MoT**, or with **I
 - [The prompt does the work](#the-prompt-does-the-work)
 - [Shops and channels](#shops-and-channels)
 - [Install](#install)
+- [Ideogram 4.6 workflow](#ideogram-46-workflow)
 - [Models](#models)
 - [The Product Brief, field by field](#the-product-brief-field-by-field)
 - [Templates](#templates)
@@ -74,6 +75,8 @@ A short prompt works too: `blue speckled coffee mug, handmade by Clay & Co, 25 d
 
 Both workflows include an **EXAMPLE PROMPTS** column on the far right, with full prompts for a dress, a 3D printed miniature and a necklace. Each one names the product and gives the price, slogan, must-mention line, brand and style, plus a list of shots with the product on a stand and in use. Copy one, drop two photos of your product, and change the details to yours.
 
+<img src="docs/images/example-prompts.jpg" width="560" alt="The EXAMPLE PROMPTS column: dress, 3D printed miniature and jewelry">
+
 **Who wins when sources disagree:** what you type in a field, then your prompt, then the template. A price or brand you never wrote is dropped, not guessed.
 
 ## Shops and channels
@@ -112,6 +115,20 @@ Restart ComfyUI, then drag one of the two workflows into the window. They work t
 | [`geekatplay_ideogram_marketing_packager.json`](workflows/geekatplay_ideogram_marketing_packager.json) | Ideogram 4.6 |
 
 In both, SenseNova reads your prompt, plans the scenes and writes the listing text. [Geekatplay Canvas](https://github.com/GeekatplayStudio/ComfyUI-Canvas) is the photo and prompt area in Bay 1.
+
+## Ideogram 4.6 workflow
+
+Bays 1, 2 and 5 work just as in the SenseNova workflow. Bay 3 holds SenseNova, which reads your prompt and writes the listing text. Bay 4 draws the pictures with Ideogram 4.6.
+
+![The Ideogram 4.6 workflow after a run](docs/images/ideogram-workflow.jpg)
+
+In Bay 4, Magic Prompt looks at your photos and rewrites each scene as an Ideogram caption. Ideogram 4.6 then draws the picture in 12 steps, with your photos attached as references. There is nothing to set here.
+
+![Bay 4: Ideogram 4.6 models, Magic Prompt, your photos and the render](docs/images/ideogram-render.jpg)
+
+The same ogre prompt and photo, drawn by Ideogram 4.6 for Social Media and Gumroad:
+
+![Contact sheet of the Ideogram 4.6 campaign](docs/images/ideogram-contact-sheet.jpg)
 
 ## Models
 
