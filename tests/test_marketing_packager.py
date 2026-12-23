@@ -517,6 +517,9 @@ class TestGeekatplayMarketingPackager(unittest.TestCase):
             self.assertLess(abs(t["gen_width"] * t["gen_height"] / packager.IDEOGRAM_TARGET_PIXELS - 1), 0.1)
             self.assertFalse(t["use_self_correction"])
         self.assertIn("Ideogram 4.6 (12 steps", packager.format_plan_summary(plan))
+        bundle, preview = packager.synthesize_copy_bundle(plan, "")
+        self.assertIn("Ideogram 4.6 Marketing Packager", bundle["generator"])
+        self.assertIn("Ideogram 4.6 Marketing Packager", preview)
 
     def test_workflow_layout_widget_sync_and_comfyui_validation(self):
         models = {

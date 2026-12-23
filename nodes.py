@@ -106,15 +106,7 @@ def _run_llm(cls, *, clip, prompt: str, system_prompt: str, reference_pack, max_
 
 
 def _allowed_registry_roots() -> list[str]:
-    roots: list[str] = []
-    for getter in (folder_paths.get_input_directory, folder_paths.get_user_directory):
-        try:
-            path = getter()
-            if path:
-                roots.append(path)
-        except Exception:
-            pass
-    return roots
+    return [folder_paths.get_input_directory(), folder_paths.get_user_directory()]
 
 
 class SenseNovaVendorSelector(io.ComfyNode):

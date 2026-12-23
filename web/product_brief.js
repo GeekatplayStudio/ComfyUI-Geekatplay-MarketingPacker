@@ -39,8 +39,7 @@ app.registerExtension({
     };
 
     const button = node.addWidget("button", "Read My Prompt & Fill These Fields", null, () => {
-      const planLinks = node.outputs.find((o) => o.name === "plan_summary").links ?? [];
-      const previews = planLinks.map((id) => String(node.graph.links[id].target_id));
+      const previews = (node.getOutputNodes(node.findOutputSlot("plan_summary")) ?? []).map((n) => String(n.id));
       app.queuePrompt(0, 1, [String(node.id), ...previews]);
     });
     button.serialize = false;

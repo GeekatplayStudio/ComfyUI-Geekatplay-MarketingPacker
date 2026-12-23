@@ -15,7 +15,7 @@
 - **Base Model:** SenseNova-U1.6-8B-MoT (`Comfy-Org/SenseNova-U1`)
 
 ### Tags
-`comfyui`, `workflow`, `sensenova`, `sensenova u1.6`, `ecommerce`, `social media`, `instagram`, `facebook`, `marketing`, `product photography`, `prompt enhancer`, `typography`, `shopify`, `etsy`, `gumroad`, `ebay`, `print on demand`, `geekatplay`
+`comfyui`, `workflow`, `sensenova`, `sensenova u1.6`, `ecommerce`, `social media`, `instagram`, `facebook`, `marketing`, `product photography`, `prompt enhancer`, `typography`, `ideogram`, `shopify`, `etsy`, `gumroad`, `ebay`, `print on demand`, `geekatplay`
 
 ### Description (Markdown)
 > **Created by Vladimir Chopine — [Geekatplay Studio](https://geekatplay.com) ([YouTube @geekatplay](https://www.youtube.com/@geekatplay))**
@@ -23,6 +23,7 @@
 > Turn **1 to 8 product photos (`@image1..@image8`)** OR a **pure text concept** into a complete, upload-ready marketing & social media bundle across **9 seller packs** — **Shopify, Social Media (Instagram 4:5, Reels/Story 9:16, Square 1:1, Facebook 1200×630, Pinterest 2:3), Etsy, Gumroad, eBay, Printify, Printful, CafePress, and Book/Media Covers** — complete with **Stage #1 LLM Prompt Enhancement**, **SenseNova U1.6 native self-corrected designer typography**, multimodal SEO & social copy, a visual contact sheet, and an upload-ready `.zip` archive.
 >
 > ### Highlights
+> - **Two workflows:** SenseNova U1.6 or Ideogram 4.6 draws the pictures. Everything else is the same: SenseNova reads your prompt and writes the listing text in both.
 > - **One prompt fills in everything (Smart Brief):** Drop your photos, write what you want in plain words, and the AI works out the product name, price, slogan, must-mention note, description, style and a separate picture for every scene you asked for. Every brief field is optional; anything you type wins.
 > - **Unified Multi-Image Plane (`Geekatplay Canvas`) OR Text-Only:** Drag-and-drop or `Ctrl+V` paste **1 to 8 product photos** onto ONE interactive **Geekatplay Canvas** plane (no messy 3–4 separate `LoadImage` boxes!), pin notes directly onto any photo, and describe your staging naturally: *"stage `@image1` on a sculpted jewelry pedestal with glowing crystal beads, capture `@image2` clasp macro, show `@image3` worn on a model's hands close-up, and design Instagram & Facebook promo ads with bold luxury typography"*. Leave the Canvas empty for instant **Text-to-Marketing** generation.
 > - **Dedicated Vendor Selector + `images_per_pack` (`0..12`):** Front-and-center checkbox matrix for all 9 seller packs with exact export dimensions/ratios in every label, `resize_mode` (`smart_center_crop` or `contain_with_pad`), and an **`images_per_pack`** field to generate exact per-vendor demo shots with varied angles (never squished into a single-image collage).
@@ -40,6 +41,7 @@
 > - **Checkpoint (`models/checkpoints/`):** `sensenova_u1.6_8b_mot_int8_convrot.safetensors`
 > - **8-Step Turbo LoRA (`models/loras/`):** `sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors`
 > - **Stage #1 PE LLM (`models/text_encoders/`, optional):** `qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors` *(or set `use_dedicated_pe_llm = False` to run with zero extra LLM download)*
+> - **Ideogram 4.6 workflow also needs:** `ideogram_4.6_int8_convrot.safetensors` (`models/diffusion_models/`, accept the terms on Hugging Face first), `qwen3vl_8b_int8_convrot.safetensors` (`models/text_encoders/`), `qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors` (`models/loras/`), `flux2-vae.safetensors` (`models/vae/`). Ideogram 4.6 weights are under a non-commercial license (commercial use only under US$1M annual revenue).
 
 ---
 
