@@ -520,6 +520,9 @@ class TestGeekatplayMarketingPackager(unittest.TestCase):
         bundle, preview = packager.synthesize_copy_bundle(plan, "")
         self.assertIn("Ideogram 4.6 Marketing Packager", bundle["generator"])
         self.assertIn("Ideogram 4.6 Marketing Packager", preview)
+        pe_request, pe_system = packager.build_pe_prompt_and_system(tasks[0])
+        self.assertIn("Ideogram 4.6", pe_system)
+        self.assertNotIn("SenseNova", pe_system + pe_request)
 
     def test_workflow_layout_widget_sync_and_comfyui_validation(self):
         models = {

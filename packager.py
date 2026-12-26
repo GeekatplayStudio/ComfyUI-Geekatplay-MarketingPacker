@@ -70,7 +70,7 @@ CANVAS_LAYOUT_TEXT = re.compile(
     r"|@image ?\d+ is a reference image\."
     r"| appears once, at [^.\n]*\. Keep its identity and details(?=\.)"
 )
-SINGLE_SCENE_RULE = "One continuous scene with one staging of the product, never a collage, split panels or side-by-side views."
+SINGLE_SCENE_RULE = "One continuous scene with one staging of the product, never a collage, split panels or side-by-side views. Keep the product at its true real-world size next to hands, people and props."
 
 
 def sanitize_slug(value: str, fallback: str = "marketing_pack") -> str:
@@ -654,6 +654,7 @@ def build_campaign_plan(
                 "reference_entries": ref_cat.get("entries", []),
                 "draft_turbo_mode": bool(draft_turbo_mode),
                 "enable_prompt_enhancer": bool(enable_prompt_enhancer),
+                "image_model": image_model,
                 "seed": (int(base_seed) + slot_index) & MAX_SEED,
             }
             tasks.append(task)
@@ -832,7 +833,8 @@ def build_asset_prompts(task: dict) -> tuple[str, str]:
 
 
 def build_pe_prompt_and_system(task: dict) -> tuple[str, str]:
-    """Build Stage #1 Prompt Analyzer & Enhancer (PE) request + system prompt adapted for SenseNova-U1.6-8B-MoT."""
+    """Build Stage #1 Prompt Analyzer & Enhancer (PE) request + system prompt for the selected image model."""
+    model = task.get("image_model", IMAGE_MODELS[0])
     has_ref = bool(task.get("has_reference_image", False))
     ref_count = int(task.get("reference_count", 1 if has_ref else 0))
     allow_text = bool(task.get("allow_text", False))
@@ -842,9 +844,9 @@ def build_pe_prompt_and_system(task: dict) -> tuple[str, str]:
 
     if has_ref:
         system_prompt = (
-            "# SenseNova U1.6 Multi-Reference & Image-Editing Prompt Enhancer (Geekatplay Studio)\n\n"
+            f"# {model} Multi-Reference & Image-Editing Prompt Enhancer (Geekatplay Studio)\n\n"
             "You are a senior commercial creative director rewriting a user's product marketing request into ONE "
-            "directly executable, ultra-detailed image generation prompt for SenseNova-U1.6-8B-MoT.\n\n"
+            f"directly executable, ultra-detailed image generation prompt for {model}.\n\n"
             "## Rules\n"
             "1. Inspect every supplied reference image in input order (`image 1`, `image 2`, ...). Use image numbers "
             "ONLY for images actually supplied. Preserve the exact product geometry, materials, colors, patterns, and "
@@ -865,9 +867,9 @@ def build_pe_prompt_and_system(task: dict) -> tuple[str, str]:
         )
     else:
         system_prompt = (
-            "# SenseNova U1.6 Commercial Text-to-Image Prompt Enhancer (Geekatplay Studio)\n\n"
+            f"# {model} Commercial Text-to-Image Prompt Enhancer (Geekatplay Studio)\n\n"
             "You are a senior commercial photographer and graphic art director expanding a user's product concept into "
-            "ONE directly executable, magazine-grade prompt for SenseNova-U1.6-8B-MoT.\n\n"
+            f"ONE directly executable, magazine-grade prompt for {model}.\n\n"
             "## Rules\n"
             "1. Begin with the image type, central product subject, viewpoint, and mood, then develop materials, "
             "lighting, staging props, depth of field, and atmospheric detail naturally.\n"
@@ -919,7 +921,7 @@ def build_pe_prompt_and_system(task: dict) -> tuple[str, str]:
         + f"Composition: {SINGLE_SCENE_RULE}\n"
         + f"Safe-Zone Requirement: {task.get('safe_zone_note', '')}\n"
         + f"{text_spec}\n\n"
-        "Rewrite and enhance this into one cohesive, vivid, directly executable SenseNova-U1.6 prompt. Plain prose, no JSON."
+        f"Rewrite and enhance this into one cohesive, vivid, directly executable {model} prompt. Plain prose, no JSON."
     )
     return pe_request, system_prompt
 

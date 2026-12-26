@@ -1,6 +1,6 @@
 # Civitai & Comfy Registry Submission Kit
 
-**Package:** `ComfyUI-Geekatplay-MarketingPacker` (`Geekatplay SenseNova Marketing Packager` v1.5.0)
+**Package:** `ComfyUI-Geekatplay-MarketingPacker` (`Geekatplay Marketing Packager (SenseNova & Ideogram)` v1.5.1)
 **Creator:** **Geekatplay Studio — Vladimir Chopine** ([geekatplay.com](https://geekatplay.com) · [YouTube @geekatplay](https://www.youtube.com/@geekatplay))
 
 ---
@@ -34,7 +34,7 @@
 >
 > ### Required Custom Node Packs
 > Install both via ComfyUI Manager / Comfy Registry or GitHub:
-> 1. **`Geekatplay SenseNova Marketing Packager`** (Publisher `geekatplay`): `https://github.com/GeekatplayStudio/ComfyUI-Geekatplay-MarketingPacker`
+> 1. **`Geekatplay Marketing Packager (SenseNova & Ideogram)`** (Publisher `geekatplay`): `https://github.com/GeekatplayStudio/ComfyUI-Geekatplay-MarketingPacker`
 > 2. **`Geekatplay Canvas`** (Unified `@image1..@image8` multi-image plane, Publisher `geekatplay`): `https://github.com/GeekatplayStudio/ComfyUI-Canvas`
 >
 > ### Models (`Comfy-Org/SenseNova-U1` & `Comfy-Org/Qwen-Image-2.1`)
